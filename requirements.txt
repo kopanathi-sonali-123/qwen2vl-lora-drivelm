@@ -1,0 +1,14 @@
+torch>=2.4
+transformers==4.46.3
+peft==0.13.2
+accelerate==1.0.1
+datasets
+pillow<12
+huggingface_hub<0.30
+safetensors
+qwen-vl-utils
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+tqdm

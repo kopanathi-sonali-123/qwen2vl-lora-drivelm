@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/
+data/*.json
+!data/.gitkeep
+*.zip
+.DS_Store
