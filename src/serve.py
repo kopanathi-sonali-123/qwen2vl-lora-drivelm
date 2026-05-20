@@ -1,22 +1,20 @@
-"""FastAPI inference server with image-embedding LRU cache.
-
-The production-thinking hook: DriveLM averages ~93 questions per keyframe.
-Without caching, the vision encoder runs redundantly for each follow-up
-question. With caching, vision features are reused once computed.
-
-Run:
-    ADAPTER_REPO=<hf-user>/qwen2vl-2b-drivelm-lora uvicorn src.serve:app \\
-        --host 0.0.0.0 --port 8000
+"""FastAPI inference server for DriveLM VLM (Qwen2-VL-2B + LoRA adapter).
 
 Endpoints:
-    GET  /healthz       - liveness check
-    POST /predict       - multipart: image (file) + question (str)
-    GET  /stats         - cache stats + cumulative latency
+    GET  /healthz   - liveness + adapter status
+    POST /predict   - multipart: image (file) + question (str) -> {answer, latency_ms}
+    GET  /stats     - request count + avg latency + cache hit rate
+    GET  /docs      - FastAPI auto-generated OpenAPI docs
 
-Cost-per-1k math (T4 @ $0.35/hr):
-    Cold (~6 s/query):   ~$0.58 / 1k
-    Warm (~3 s/query):   ~$0.32 / 1k  (most queries when batched per-image)
-    Warm batch_size=4:   ~$0.13 / 1k
+Run locally:
+    pip install -r requirements.txt
+    ADAPTER_REPO=Kopanathi-Sonali/qwen2vl-2b-drivelm-lora \\
+        uvicorn src.serve:app --host 0.0.0.0 --port 8000
+
+Test:
+    curl -X POST localhost:8000/predict \\
+        -F "image=@samples/test.jpg" \\
+        -F "question=What is the status of the vehicle in front of the ego car?"
 """
 from __future__ import annotations
 import hashlib, io, os, time
@@ -31,12 +29,12 @@ from PIL import Image
 from transformers import Qwen2VLForConditionalGeneration, AutoProcessor
 
 MODEL_ID    = "Qwen/Qwen2-VL-2B-Instruct"
-MIN_PIX     = 128 * 28 * 28
-MAX_PIX     = 384 * 28 * 28
-CACHE_SIZE  = 128            # ~3 MB per entry * 128 ≈ 400 MB
+MIN_PIX     = 128 * 28 * 28      # ≈ 100 K pixels
+MAX_PIX     = 384 * 28 * 28      # ≈ 300 K pixels (~600×500)
+CACHE_SIZE  = 128                # bytes-keyed cache; ~16 MB total
 MAX_TOKENS  = 64
 
-_state = {}
+_state: dict = {}
 
 
 @asynccontextmanager
@@ -58,104 +56,116 @@ async def lifespan(app: FastAPI):
         MODEL_ID, min_pixels=MIN_PIX, max_pixels=MAX_PIX
     )
     _state.update(
-        model=model, processor=processor,
-        cache=OrderedDict(),         # image_hash -> (pixel_values, image_grid_thw)
+        model=model, processor=processor, adapter=adapter,
+        cache=OrderedDict(),   # sha1(image_bytes) -> PIL.Image (small, ~16 MB total at 600x500)
         stats={"requests": 0, "cache_hits": 0, "total_latency_s": 0.0},
     )
-    print(f"ready in {time.perf_counter() - t0:.1f}s")
+    print(f"ready in {time.perf_counter() - t0:.1f}s; adapter={adapter or 'baseline'}")
     yield
     _state.clear()
 
 
-app = FastAPI(lifespan=lifespan, title="DriveLM-VLM")
+app = FastAPI(lifespan=lifespan, title="DriveLM-VLM",
+              description="Vision-Language QA for driving scenes (Qwen2-VL-2B + LoRA)")
 
+
+# ---------- endpoints ----------
 
 @app.get("/healthz")
 def healthz():
-    return {"ok": True, "model": MODEL_ID,
-            "adapter": bool(os.environ.get("ADAPTER_REPO") or os.environ.get("ADAPTER_PATH"))}
+    """Liveness probe — returns ok + model + adapter status."""
+    return {
+        "ok": True,
+        "model": MODEL_ID,
+        "adapter": _state.get("adapter") or None,
+        "device": str(next(_state["model"].parameters()).device) if _state else "loading",
+    }
 
 
 @app.get("/stats")
 def stats():
+    """Runtime stats: requests, cache hit rate, avg latency, estimated cost."""
     s = _state["stats"]
-    cache_size = len(_state["cache"])
-    hit_rate = s["cache_hits"] / s["requests"] if s["requests"] else 0
-    avg_lat  = s["total_latency_s"] / s["requests"] if s["requests"] else 0
+    n = s["requests"]
+    hit_rate = s["cache_hits"] / n if n else 0
+    avg_lat  = s["total_latency_s"] / n if n else 0
     return {
-        "requests":            s["requests"],
-        "cache_size":          cache_size,
+        "requests":            n,
+        "cache_size":          len(_state["cache"]),
         "cache_capacity":      CACHE_SIZE,
-        "cache_hit_rate":      hit_rate,
-        "avg_latency_s":       avg_lat,
-        "cost_per_1k_queries": round(avg_lat * 0.35 / 3.6, 4),  # T4 @ $0.35/hr
+        "cache_hit_rate":      round(hit_rate, 3),
+        "avg_latency_s":       round(avg_lat, 3),
+        "cost_per_1k_queries": round(avg_lat * 0.35 / 3.6, 4),   # T4 @ $0.35/hr
     }
 
 
-def _get_vision_features(image_bytes: bytes, processor):
-    """Cache vision-tower output keyed by image content hash."""
+# ---------- image cache ----------
+
+def _get_or_cache_image(image_bytes: bytes) -> tuple[Image.Image, bool]:
+    """Return (PIL Image, hit). Caches *decoded* PIL images keyed by bytes hash."""
     h = hashlib.sha1(image_bytes).hexdigest()
     cache = _state["cache"]
     if h in cache:
         cache.move_to_end(h)
         _state["stats"]["cache_hits"] += 1
-        return cache[h]
-
+        return cache[h], True
     img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
-    # we cache the *processor outputs* (cheap & robust) rather than ViT activations
-    enc = processor.image_processor(images=[img], return_tensors="pt")
-    pv  = enc["pixel_values"].to(_state["model"].device)
-    grid = enc["image_grid_thw"].to(_state["model"].device)
-    entry = (pv, grid)
-    cache[h] = entry
+    cache[h] = img
     if len(cache) > CACHE_SIZE:
         cache.popitem(last=False)
-    return entry
+    return img, False
 
+
+# ---------- inference ----------
 
 @torch.inference_mode()
-def _generate(image_bytes: bytes, question: str):
+def _generate(img: Image.Image, question: str) -> str:
     model     = _state["model"]
     processor = _state["processor"]
 
-    pixel_values, image_grid_thw = _get_vision_features(image_bytes, processor)
-
     messages = [{"role": "user", "content": [
-        {"type": "image"},                       # placeholder; pixels already extracted
-        {"type": "text", "text": question},
+        {"type": "image", "image": img},
+        {"type": "text",  "text": question},
     ]}]
     text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
-    text_enc = processor.tokenizer([text], return_tensors="pt").to(model.device)
+    inputs = processor(text=[text], images=[img], return_tensors="pt").to(model.device)
 
     out = model.generate(
-        input_ids=text_enc.input_ids,
-        attention_mask=text_enc.attention_mask,
-        pixel_values=pixel_values,
-        image_grid_thw=image_grid_thw,
+        **inputs,
         max_new_tokens=MAX_TOKENS,
         do_sample=False,
         use_cache=True,
     )
-    n_in = text_enc.input_ids.shape[1]
+    n_in = inputs.input_ids.shape[1]
     return processor.batch_decode(out[:, n_in:], skip_special_tokens=True)[0].strip()
 
 
 @app.post("/predict")
 async def predict(
-    image: Annotated[UploadFile, File(description="JPG / PNG image")],
+    image: Annotated[UploadFile, File(description="JPG / PNG image (driving scene)")],
     question: Annotated[str, Form(description="Free-form question about the scene")],
 ):
-    if not image or not question:
-        raise HTTPException(400, "image and question required")
+    """Single-image VQA. Returns short answer + measured latency."""
+    if not image or not question.strip():
+        raise HTTPException(400, "image file and non-empty question are required")
+
     t0 = time.perf_counter()
     image_bytes = await image.read()
-    try:
-        answer = _generate(image_bytes, question)
-    except Exception as e:
-        raise HTTPException(500, f"inference failed: {e}")
-    latency = time.perf_counter() - t0
+    if len(image_bytes) == 0:
+        raise HTTPException(400, "empty image file")
 
+    try:
+        img, cache_hit = _get_or_cache_image(image_bytes)
+        answer = _generate(img, question)
+    except Exception as e:
+        raise HTTPException(500, f"inference failed: {type(e).__name__}: {e}")
+
+    latency = time.perf_counter() - t0
     _state["stats"]["requests"] += 1
     _state["stats"]["total_latency_s"] += latency
 
-    return {"answer": answer, "latency_ms": round(latency * 1000, 1)}
+    return {
+        "answer":     answer,
+        "latency_ms": round(latency * 1000, 1),
+        "cache_hit":  cache_hit,
+    }

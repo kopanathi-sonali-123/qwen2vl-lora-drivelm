@@ -1,5 +1,6 @@
-torch>=2.4
+torch>=2.4,<2.6
 transformers==4.46.3
+tokenizers>=0.20,<0.21
 peft==0.13.2
 accelerate==1.0.1
 datasets
@@ -10,5 +11,7 @@ qwen-vl-utils
 fastapi
 uvicorn[standard]
 python-multipart
+requests
 numpy
 tqdm
+matplotlib

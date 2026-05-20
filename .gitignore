@@ -1,8 +1,27 @@
+# Python
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Large weights / archives (adapter is on HF Hub, raw datasets are external)
 checkpoints/
-data/*.json
-!data/.gitkeep
+*.safetensors
 *.zip
+*.tar
+*.tgz
+
+# OS / IDE
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Personal interview notes (kept local only)
+docs/INTERVIEW_PREP.md

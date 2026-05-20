@@ -1,0 +1,2002 @@
+[
+    {
+        "question": "Which lanes are each important object on in the scene?",
+        "answer": "<c1,CAM_BACK,820.8,525.8> is on the ego lane, and <c3,CAM_FRONT_RIGHT,5.0,401.7> is also on the ego lane.",
+        "qtype": "perception",
+        "frame_token": "9897195554d64f90856681a17d008b94",
+        "pred": "In the image, the important objects and their lanes are as follows:\n\n1. **Bus**: The bus is on the right side of the road, occupying the right lane.\n2. **Cars**: There are several cars on the left side of the road, occupying the left lane.\n3. **Truck**: A",
+        "latency_s": 5.376608853000107,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "Will <c4,CAM_FRONT,620.8,536.7> change its motion state based on <c5,CAM_BACK,915.0,535.0>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "3d70560bffe44ea09f8ecf8e0498ee08",
+        "pred": "It is not possible to determine the motion state of the XPO Logistics truck based on the image alone. The truck's motion state would depend on its current position and the direction it is facing.",
+        "latency_s": 3.9484416069999497,
+        "n_in": 430,
+        "n_out": 40
+    },
+    {
+        "question": "What is the status of the cars that are to the back of the ego car?",
+        "answer": "Many cars are moving.",
+        "qtype": "perception",
+        "frame_token": "921bb903c38c4254b89223474145b43f",
+        "pred": "The cars to the back of the ego car are parked in a row, with some of them facing the camera and others facing away. The cars appear to be stationary and not in motion.",
+        "latency_s": 3.9815461560001495,
+        "n_in": 402,
+        "n_out": 39
+    },
+    {
+        "question": "Is <c3,CAM_FRONT,756.7,540.0> an object that the ego vehicle should consider in the current scene?",
+        "answer": "Yes.",
+        "qtype": "planning",
+        "frame_token": "303b6a3fdf8b4d9384c2668c07c604c7",
+        "pred": "The object in the current scene is a car. It is located in the middle of the road, and it is moving towards the right side of the image. The car is not the focus of the current scene, but it is an important element to consider in the context of the road and traffic conditions.",
+        "latency_s": 5.3251732979999815,
+        "n_in": 418,
+        "n_out": 62
+    },
+    {
+        "question": "What object would consider <c2,CAM_BACK,835.0,590.0> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "b4939bcb4561499fb3e48edd48de6182",
+        "pred": "The object that would consider the coordinates <c2, CAM_BACK, 835.0, 590.0> to be most relevant to its decision is the traffic light.",
+        "latency_s": 4.249915710000096,
+        "n_in": 416,
+        "n_out": 41
+    },
+    {
+        "question": "Are there motorcycles without riders to the back left of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "a2b52f052dbb4202a7e3f4b767ca645b",
+        "pred": "There is no existence of motorcycles or riders in the image description.",
+        "latency_s": 2.51856294900017,
+        "n_in": 399,
+        "n_out": 14
+    },
+    {
+        "question": "Based on the observations of <c2,CAM_FRONT_RIGHT,884.2,653.6>, what are possible actions to be taken by <c3,CAM_BACK,813.3,587.5>? What is the reason?",
+        "answer": "The action is to decelerate and go ahead; the reason is to avoid a collision.",
+        "qtype": "prediction",
+        "frame_token": "867b8f137c5048c398bd80a74a2685ea",
+        "pred": "The actions that can be taken by <c3,CAM_BACK,813.3,587.5> are:\n\n1. <c3,CAM_BACK,813.3,587.5> can stop the car and turn off the headlights.\n2. <c3",
+        "latency_s": 5.513569469000004,
+        "n_in": 442,
+        "n_out": 64
+    },
+    {
+        "question": "What is the visual description of <c1,CAM_BACK,340.0,454.2>?",
+        "answer": "Red truck.",
+        "qtype": "perception",
+        "frame_token": "858559433d1e49498c50db548e19cadd",
+        "pred": "The image shows a rainy day in a city with a wet road, buildings in the background, and some vehicles on the road. The sky is overcast, and the street is wet, indicating recent rain.",
+        "latency_s": 4.2952505810001185,
+        "n_in": 410,
+        "n_out": 43
+    },
+    {
+        "question": "What is the future state of <c2,CAM_FRONT_RIGHT,453.1,617.1>?",
+        "answer": "Stationary.",
+        "qtype": "prediction",
+        "frame_token": "6c04bc0574694cfba42504c69ad98d5a",
+        "pred": "The image you provided shows a rainy city street with buildings and cars. The future state of the image cannot be determined as it is a static image and does not show any changes or movement.",
+        "latency_s": 4.0363411540001835,
+        "n_in": 411,
+        "n_out": 39
+    },
+    {
+        "question": "Are <c1,CAM_BACK,682.5,544.2> and <c2,CAM_FRONT,847.5,608.2> traffic signs?",
+        "answer": "Only one of the boxes is a traffic sign.",
+        "qtype": "prediction",
+        "frame_token": "ccc1239373064283aed9c4e7c953862e",
+        "pred": "The image you provided shows a dark, nighttime road with a few visible traffic signs. The signs are not clearly visible due to the low light conditions. The road appears to be a multi-lane highway or expressway, with lanes marked by white arrows and lane dividers. The signs are not clearly visible due to the",
+        "latency_s": 5.637840998999991,
+        "n_in": 428,
+        "n_out": 64
+    },
+    {
+        "question": "What is the priority of the objects that the ego vehicle should consider?(in descending order)",
+        "answer": "The priority of the objects that the ego vehicle should consider (in descending order) is <c2,CAM_BACK_LEFT,1151.7,576.7>, <c3,CAM_FRONT,835.8,576.7>, <c4,CAM_BACK,832.5,577.5>, <c1,CAM_FRONT,1500.8,485.0>.",
+        "qtype": "planning",
+        "frame_token": "16feed9c3ea34bdead251d7c4116e48d",
+        "pred": "1. Traffic lights: The traffic light is the first priority as it controls the flow of traffic and ensures safety for all road users.\n2. Pedestrians: The pedestrian crossing is the second priority as it ensures the safety of pedestrians and prevents accidents.\n3. Other vehicles: The other vehicles on the road are the",
+        "latency_s": 5.491322200000013,
+        "n_in": 403,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c1,CAM_BACK,753.7,691.3> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "0530ab8fcb2540a897ecfb37b43ae64a",
+        "pred": "The probability of colliding with the car at <c1,CAM_BACK,753.7,691.3> after the ego vehicle goes straight and keeps the same speed is 0.0.",
+        "latency_s": 4.417294953999999,
+        "n_in": 424,
+        "n_out": 46
+    },
+    {
+        "question": "Are there bicycles with riders to the front of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "464a82c88b4a420a9639cca247918a7c",
+        "pred": "There are no bicycles or riders visible in the image.",
+        "latency_s": 2.453657757999963,
+        "n_in": 398,
+        "n_out": 12
+    },
+    {
+        "question": "What is the probability of colliding with <c3,CAM_BACK,929.2,488.3> after the ego vehicle steps on the brakes?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "45ee86d8b3ce4efc8bb6bbb1f5df32f0",
+        "pred": "The probability of colliding with the car at <c3,CAM_BACK,929.2,488.3> after the ego vehicle steps on the brakes is 0.",
+        "latency_s": 4.093008313000155,
+        "n_in": 421,
+        "n_out": 41
+    },
+    {
+        "question": "What object should the ego vehicle notice first when the ego vehicle is getting to the next possible location? What is the state of the object that is first noticed by the ego vehicle and what action should the ego vehicle take? What object should the ego vehicle notice second when the ego vehicle is getting to the next possible location? What is the state of the object perceived by the ego vehicle as second and what action should the ego vehicle take? What object should the ego vehicle notice third? What is the state of the object perceived by the ego vehicle as third and what action should the ego vehicle take?",
+        "answer": "Firstly, notice that <c1,CAM_FRONT,465.0,472.5>. The object is stationary, so the ego vehicle should continue moving forward at the same speed. Secondly, notice that <c2,CAM_BACK,1067.5,553.3>. The object is moving ahead, so the ego vehicle should continue moving forward at the same speed. Thirdly, notice that <c3,CAM_BACK,831.7,521.7>. The object is moving ahead, so the ego vehicle should continue moving forward at the same speed.",
+        "qtype": "prediction",
+        "frame_token": "8937b75340024a919b5f9b4c86608bdd",
+        "pred": "When the ego vehicle is getting to the next possible location, the first object the ego vehicle should notice is the streetlight on the right side of the road. The streetlight is illuminated, and the ego vehicle should take the action of slowing down and preparing to stop at the intersection. The second object the ego vehicle should",
+        "latency_s": 5.718857076999939,
+        "n_in": 504,
+        "n_out": 64
+    },
+    {
+        "question": "Will <c2,CAM_FRONT_RIGHT,192.2,450.8> be in the moving direction of <c1,CAM_BACK,344.4,523.7>?",
+        "answer": "Yes.",
+        "qtype": "prediction",
+        "frame_token": "0c35f172e77f4aaeb754469138c0a9c8",
+        "pred": "Yes, <c2,CAM_FRONT_RIGHT,192.2,450.8> will be in the moving direction of <c1,CAM_BACK,344.4,523.7>.",
+        "latency_s": 4.704220341999871,
+        "n_in": 431,
+        "n_out": 49
+    },
+    {
+        "question": "What actions taken by the ego vehicle can lead to a collision with <c4,CAM_FRONT_RIGHT,843.9,549.3>?",
+        "answer": "Slight right turn.",
+        "qtype": "planning",
+        "frame_token": "1fa6aca1585d44a39193e0d2531e5ce7",
+        "pred": "The ego vehicle is approaching a pedestrian crossing in the rain. The actions that can lead to a collision with pedestrians include:\n\n1. **Speeding**: If the ego vehicle is traveling too fast, it may not have enough time to react to pedestrians crossing the street.\n2. **Braking**: If the ego vehicle is",
+        "latency_s": 5.439709835000031,
+        "n_in": 418,
+        "n_out": 64
+    },
+    {
+        "question": "What actions taken by the ego vehicle can lead to a collision with <c3,CAM_FRONT,517.5,514.2>?",
+        "answer": "Moderate left turn.",
+        "qtype": "planning",
+        "frame_token": "5bf2c08a429945deb149c1916bfe04e3",
+        "pred": "The ego vehicle is approaching a pedestrian crossing on the left side of the road. The pedestrian crossing is located at the intersection of the road and the sidewalk. The pedestrian crossing is a potential hazard for the ego vehicle if the vehicle does not slow down or stop at the crossing before reaching it. If the ego vehicle does not",
+        "latency_s": 5.629167036000126,
+        "n_in": 417,
+        "n_out": 64
+    },
+    {
+        "question": "What is the visual description of <c1,CAM_BACK,840.0,522.5>?",
+        "answer": "White SUV.",
+        "qtype": "perception",
+        "frame_token": "e493c2fddd1b4f819ff05033fa4e6a55",
+        "pred": "The image shows a city street with a silver car stopped at a traffic light. The background features tall buildings and a modern building with a glass facade. The sky is overcast.",
+        "latency_s": 3.989093450999917,
+        "n_in": 410,
+        "n_out": 37
+    },
+    {
+        "question": "What object would consider <c1,CAM_BACK,791.7,499.2> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "f3c133e463624f328afeee503cd54425",
+        "pred": "The object that would consider the camera position (CAM_BACK, 791.7, 499.2) to be most relevant is the streetlight.",
+        "latency_s": 3.9126912520000587,
+        "n_in": 416,
+        "n_out": 36
+    },
+    {
+        "question": "Which object is most likely to be occluded by <c4,CAM_BACK,187.5,546.7>? Would this object affect the ego vehicle? Based on this object, what action of the ego vehicle is dangerous?",
+        "answer": "None, no, none.",
+        "qtype": "prediction",
+        "frame_token": "5eda7aefbded40b9a1b1cfdfb1de2b06",
+        "pred": "The most likely object to be occluded by <c4,CAM_BACK,187.5,546.7> is the car in the middle of the road. This object would affect the ego vehicle because it is in the path of the car, potentially causing a collision. Based on this object",
+        "latency_s": 5.498026671999924,
+        "n_in": 436,
+        "n_out": 64
+    },
+    {
+        "question": "Is <c4,CAM_FRONT,653.3,515.0> an object that the ego vehicle should consider in the current scene?",
+        "answer": "Yes.",
+        "qtype": "planning",
+        "frame_token": "2d2b9252567e42338a624c975465849c",
+        "pred": "The object in the current scene is a red object that appears to be a car. It is located on the left side of the road and is moving towards the camera. The object is illuminated by the streetlights, making it visible. It is important for the ego vehicle to be aware of the presence of this object and",
+        "latency_s": 5.6620937129998765,
+        "n_in": 418,
+        "n_out": 64
+    },
+    {
+        "question": "Are <c3,CAM_FRONT,542.5,501.7> and <c2,CAM_FRONT,17.5,475.8> traffic signs?",
+        "answer": "Neither is a traffic sign.",
+        "qtype": "prediction",
+        "frame_token": "20429667e9904d858e8b71656b164056",
+        "pred": "The image you provided shows a street scene at dusk or early evening. The streetlights are on, and there are trees lining the sides of the road. There are no visible traffic signs in the image.",
+        "latency_s": 4.284038172999999,
+        "n_in": 427,
+        "n_out": 42
+    },
+    {
+        "question": "What is the relative positioning of the important objects in the current scene?",
+        "answer": "<c2,CAM_BACK,1406.3,686.7> is in front of <c1,CAM_BACK,835.8,427.5>, <c3,CAM_FRONT_RIGHT,205.8,472.5> is in front of <c1,CAM_BACK,835.8,427.5>, and <c3,CAM_FRONT_RIGHT,205.8,472.5> is to the front right of <c2,CAM_BACK,1406.3,686.7>.",
+        "qtype": "perception",
+        "frame_token": "0079eb19979944d4a550ecdc120d981e",
+        "pred": "The important objects in the current scene are the traffic lights, the buildings, and the road. The traffic lights are located in the middle of the image, with the buildings on either side. The road is the main pathway in the image.",
+        "latency_s": 4.778334043000086,
+        "n_in": 399,
+        "n_out": 49
+    },
+    {
+        "question": "Is <c3,CAM_BACK,1180.0,630.8> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "30de1c4c6e1f41e59261a5c5e8ca38b0",
+        "pred": "The object in the image is a traffic sign. It is a rectangular sign with a green background and white text, indicating the name of a road or a street.",
+        "latency_s": 3.753228598000078,
+        "n_in": 414,
+        "n_out": 34
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving slowly.",
+        "qtype": "behavior",
+        "frame_token": "83a7d0698a44472cad433f37783e0875",
+        "pred": "The behavior of the ego vehicle in this image appears to be stationary or moving slowly. The traffic lights are green, indicating that the vehicle can proceed. There are no visible signs of congestion or heavy traffic, suggesting that the road is not currently busy. The pedestrians are also stationary, and there are no immediate signs of pedestrians",
+        "latency_s": 5.497260813999901,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "In this scenario, what are safe actions to take for the ego vehicle?",
+        "answer": "Keep going at the same speed, decelerate gradually without braking.",
+        "qtype": "planning",
+        "frame_token": "2f1b0dcdbfba4b698598ac44c8a1a03a",
+        "pred": "In the image, the ego vehicle is driving down a city street with several cars parked on the side of the road. Here are some safe actions to take for the ego vehicle:\n\n1. **Check\u76f2\u533a**: Ensure that there are no pedestrians or other vehicles in your blind spot before changing lanes or making turns.\n2",
+        "latency_s": 5.438550285999781,
+        "n_in": 400,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c1,CAM_BACK_RIGHT,877.5,634.2> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "7659f125cc914b9b8be91ec5618e4cb2",
+        "pred": "The probability of colliding with the car at <c1,CAM_BACK_RIGHT,877.5,634.2> after the ego vehicle goes straight and keeps the same speed is 0.0.",
+        "latency_s": 4.537410101999967,
+        "n_in": 425,
+        "n_out": 47
+    },
+    {
+        "question": "Would <c3,CAM_FRONT,874.2,561.7> be in the moving direction of the ego vehicle?",
+        "answer": "Yes.",
+        "qtype": "prediction",
+        "frame_token": "5906bd1823c84237aa5dd341b8127f5c",
+        "pred": "The person in the blue shirt and brown pants is walking in the direction of the ego vehicle.",
+        "latency_s": 3.3633511909999925,
+        "n_in": 415,
+        "n_out": 20
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving slowly.",
+        "qtype": "behavior",
+        "frame_token": "12c04e1ea05c49a1a9bcfd9df9395e04",
+        "pred": "The ego vehicle is approaching a merge point with a \"Merge Slow\" sign. The sign indicates that the vehicle should slow down and merge into the adjacent lane. The behavior of the ego vehicle should be to come to a complete stop at the merge point, then proceed to merge into the adjacent lane.",
+        "latency_s": 5.218311854999911,
+        "n_in": 393,
+        "n_out": 61
+    },
+    {
+        "question": "What is the target action of the ego vehicle?",
+        "answer": "Stationary.",
+        "qtype": "planning",
+        "frame_token": "4b8270fbeee649278bd75a7b42790196",
+        "pred": "The target action of the ego vehicle is to turn right at the intersection.",
+        "latency_s": 2.7332088139999087,
+        "n_in": 395,
+        "n_out": 16
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving very fast.",
+        "qtype": "behavior",
+        "frame_token": "9ca3ae3c6a8b4776b8543bb94f76ce5f",
+        "pred": "The behavior of the ego vehicle in this scenario is likely to be driving on a road with a slight curve to the right. The road appears to be well-maintained and clear, with no visible obstructions or traffic. The presence of a sign for \"Mediacorp\" suggests that the road is likely in a",
+        "latency_s": 5.4873696180000024,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the truck that is to the back left of the ego car?",
+        "answer": "One truck is parked.",
+        "qtype": "perception",
+        "frame_token": "5af10a5cd86049b896c66509a0734849",
+        "pred": "The truck that is to the back left of the ego car is a moving truck, which is typically used for moving or transporting goods.",
+        "latency_s": 3.3201557670001876,
+        "n_in": 403,
+        "n_out": 28
+    },
+    {
+        "question": "Will <c4,CAM_FRONT,1010.7,411.4> be in the moving direction of <c1,CAM_FRONT_LEFT,748.3,553.3>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "e4700cf5fa7a4aa8b673be3d257a08c4",
+        "pred": "The image shows a rainy day with a foggy atmosphere, and the traffic light is red. The question \"Will <c4,CAM_FRONT,1010.7,411.4> be in the moving direction of <c1,CAM_FRONT_LEFT,748.3,5",
+        "latency_s": 5.491068239000015,
+        "n_in": 432,
+        "n_out": 64
+    },
+    {
+        "question": "Are there moving cars to the front left of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "73be747124d34b64a0ff0b473981feec",
+        "pred": "Yes, there are moving cars to the front left of the ego car. The car in the foreground is moving forward, and there are other cars in the background that are also moving.",
+        "latency_s": 4.036926362000031,
+        "n_in": 398,
+        "n_out": 38
+    },
+    {
+        "question": "What is the moving status of object <c4,CAM_FRONT,810.0,494.2>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "14d05682273e4dc7829bb79aff791512",
+        "pred": "The object is moving.",
+        "latency_s": 2.108029444000067,
+        "n_in": 411,
+        "n_out": 6
+    },
+    {
+        "question": "What are objects to the back of the ego car?",
+        "answer": "There is one car behind the ego car.",
+        "qtype": "perception",
+        "frame_token": "2be3a584f7254ad49cea8c5b273ada14",
+        "pred": "In the image, there are several objects to the back of the ego car. These include:\n\n1. Another car: A car is visible in the distance, following the ego car.\n2. Streetlights: Several streetlights are visible along the road, providing illumination.\n3. Trees: There are trees on both sides",
+        "latency_s": 5.332848713999965,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "Are <c2,CAM_FRONT,976.7,526.7> and <c1,CAM_BACK_LEFT,229.2,610.0> traffic signs?",
+        "answer": "Neither is a traffic sign.",
+        "qtype": "prediction",
+        "frame_token": "598e7958803149318bed3c7c6b288833",
+        "pred": "The image shows a street at night with a few traffic signs visible. The signs are not clearly visible in the image, but they are typically rectangular and have a white background with black text or symbols. The signs are not clearly visible in the image, but they are typically rectangular and have a white background with black text or",
+        "latency_s": 5.513005172000021,
+        "n_in": 429,
+        "n_out": 64
+    },
+    {
+        "question": "Are there traffic cones to the back left of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "1f849b9356d54294b0ad4a9045fe244c",
+        "pred": "Yes, there are traffic cones to the back left of the ego car.",
+        "latency_s": 2.675429839999879,
+        "n_in": 398,
+        "n_out": 16
+    },
+    {
+        "question": "Will <c4,CAM_FRONT,1025.8,498.3> be in the moving direction of <c1,CAM_BACK,615.0,508.3>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "272ac752ea204e9891ebdb2fb8928fab",
+        "pred": "The traffic light is showing a green light, which means that vehicles can proceed. Therefore, <c4,CAM_FRONT,1025.8,498.3> will be in the moving direction of <c1,CAM_BACK,615.0,508.3>.",
+        "latency_s": 5.397947445999989,
+        "n_in": 431,
+        "n_out": 64
+    },
+    {
+        "question": "What are objects to the front right of the ego car?",
+        "answer": "There are many barriers and one pedestrian to the front right of the ego car.",
+        "qtype": "perception",
+        "frame_token": "e493c2fddd1b4f819ff05033fa4e6a55",
+        "pred": "In the image, the objects to the front right of the ego car are:\n\n1. **Traffic Light**: The traffic light is red, indicating that the car should stop.\n2. **Orange and White Traffic Cone**: There is an orange and white traffic cone on the road, which is typically used to mark a pedestrian",
+        "latency_s": 5.499349722000034,
+        "n_in": 397,
+        "n_out": 64
+    },
+    {
+        "question": "Are there moving buses to the back of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "d2170a4a449542fc8a79c03aca5b288d",
+        "pred": "There is no existence of buses in the image.",
+        "latency_s": 2.409445839,
+        "n_in": 397,
+        "n_out": 11
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is slightly steering to the right. The ego vehicle is driving fast.",
+        "qtype": "behavior",
+        "frame_token": "e3822333607844f8afdc115dbcc24ddc",
+        "pred": "The behavior of the ego vehicle in this scenario is likely to be cautious and slow. The road is wet, and the presence of a fire hydrant suggests that there may be a risk of flooding or slippery conditions. The driver should be prepared to stop if necessary and be aware of their surroundings to avoid accidents. It is",
+        "latency_s": 5.32293364599991,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c2,CAM_FRONT_LEFT,318.3,495.0> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "902f44dae1e241a3993564390858949c",
+        "pred": "The probability of colliding with the object <c2,CAM_FRONT_LEFT,318.3,495.0> after the ego vehicle goes straight and keeps the same speed is 0.0.",
+        "latency_s": 4.370949954000025,
+        "n_in": 425,
+        "n_out": 46
+    },
+    {
+        "question": "Are there barriers to the front right of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "c21bdb53ed5247259694c10ecb615edc",
+        "pred": "In the image, there are no visible barriers to the front right of the ego car. The road appears to be clear and there are no visible barriers or obstacles in the immediate vicinity.",
+        "latency_s": 4.002177011000185,
+        "n_in": 397,
+        "n_out": 38
+    },
+    {
+        "question": "Will <c2,CAM_BACK,33.0,537.2> be in the moving direction of <c1,CAM_BACK,21.7,561.7>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "9c36a83b6c2c4cb894c55e1f151afc09",
+        "pred": "The person in the image is not in the moving direction of the camera.",
+        "latency_s": 2.662912758999937,
+        "n_in": 428,
+        "n_out": 16
+    },
+    {
+        "question": "What is the moving status of object <c3,CAM_BACK,838.3,561.7>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "2e200ef0c5b24a4c981197fcb5a8fdb5",
+        "pred": "The object is stationary.",
+        "latency_s": 1.9863659650000045,
+        "n_in": 411,
+        "n_out": 6
+    },
+    {
+        "question": "In this scenario, what object is most likely to consider <c3,CAM_FRONT_RIGHT,674.5,319.0>?",
+        "answer": "The ego vehicle.",
+        "qtype": "prediction",
+        "frame_token": "30519272cb81497e916ab1d3f23ed547",
+        "pred": "In the image, the most likely object to consider is the person standing on the sidewalk.",
+        "latency_s": 2.689443013000073,
+        "n_in": 416,
+        "n_out": 19
+    },
+    {
+        "question": "Which object is most likely to be occluded by <c3,CAM_FRONT,847.5,510.0>? Would this object affect the ego vehicle? Based on this object, what action of the ego vehicle is dangerous?",
+        "answer": "None, no, none.",
+        "qtype": "prediction",
+        "frame_token": "505fe98faa2843a8b11e082e6b2274a3",
+        "pred": "The most likely object to be occluded by the ego vehicle is the pedestrian crossing sign. This sign is located on the right side of the road and is relatively close to the ego vehicle. If the ego vehicle were to move too quickly, it could accidentally hit the pedestrian crossing sign, causing it to be occluded and",
+        "latency_s": 5.420174842000051,
+        "n_in": 436,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c1,CAM_BACK,1509.3,562.3> after the ego vehicle decelerates and goes straight?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "f0e31ec6112148b689a91a56cec3bfab",
+        "pred": "It is not possible to determine the probability of colliding with the object <c1,CAM_BACK,1509.3,562.3> after the ego vehicle decelerates and goes straight based on the information provided. The image only shows the perspective of the ego vehicle and does not provide",
+        "latency_s": 5.584365797999908,
+        "n_in": 424,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.",
+        "qtype": "behavior",
+        "frame_token": "9f3ef9d1ec7345e4a52628b8ea64abae",
+        "pred": "The ego vehicle is currently traveling on a two-lane road with a yellow taxi on the left and a red car on the right. The road is currently clear, and there are no visible obstacles or traffic signals in the immediate vicinity. The taxi is moving forward, and the red car is stationary. Based on this information",
+        "latency_s": 5.5324320130000615,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the target action of the ego vehicle?",
+        "answer": "Turn left.",
+        "qtype": "planning",
+        "frame_token": "b46fed9a3ff4480fb94856f2e9cb92fe",
+        "pred": "The target action of the ego vehicle is to turn right.",
+        "latency_s": 2.5060834549999527,
+        "n_in": 395,
+        "n_out": 13
+    },
+    {
+        "question": "What is the moving status of object <c3,CAM_FRONT,1030.8,498.3>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "7b4d5be42bd54587a6e13e26f1e7871d",
+        "pred": "The object <c3,CAM_FRONT,1030.8,498.3> is a car that is moving forward.",
+        "latency_s": 3.347539437999785,
+        "n_in": 412,
+        "n_out": 31
+    },
+    {
+        "question": "Is <c1,CAM_FRONT,1030.5,455.4> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "ea7361ee3f2f4a64948e339e95d70b31",
+        "pred": "The image shows a bus approaching a pedestrian crossing. The sign on the left side of the image indicates a \"Road Closed Crossing,\" which is a road barrier. Therefore, the correct answer is:\n\nIs <c1,CAM_FRONT,1030.5,455.4> a road barrier or",
+        "latency_s": 5.3857404920001954,
+        "n_in": 414,
+        "n_out": 64
+    },
+    {
+        "question": "What are objects to the front of the ego car?",
+        "answer": "There are three traffic cones, three construction vehicles, two pedestrians, one truck, and one car in front of the ego car.",
+        "qtype": "perception",
+        "frame_token": "cb7640f447694bb38ace582edf8e4f83",
+        "pred": "In the image, there are several objects in front of the ego car:\n\n1. **Cone**: There are several orange traffic cones placed on the side of the road.\n2. **Cable**: There is a long cable running along the side of the road.\n3. **Cable Car**: There is a",
+        "latency_s": 5.450294530999827,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "Is <c3,CAM_FRONT_RIGHT,910.0,532.5> an object that the ego vehicle should consider in the current scene?",
+        "answer": "No.",
+        "qtype": "planning",
+        "frame_token": "d5b3d5e487394761af1d9bd5cd3bdec6",
+        "pred": "Yes, the object <c3,CAM_FRONT_RIGHT,910.0,532.5> appears to be a car parked on the side of the road. It is located in the background of the image and is not in the immediate path of the ego vehicle. It is important to consider the",
+        "latency_s": 5.378541508000126,
+        "n_in": 419,
+        "n_out": 64
+    },
+    {
+        "question": "What is the target action of the ego vehicle?",
+        "answer": "Go straight.",
+        "qtype": "planning",
+        "frame_token": "e610925b2e4e430d992b03bee0dc4ef2",
+        "pred": "The target action of the ego vehicle is to drive straight ahead on the road.",
+        "latency_s": 2.729327126000044,
+        "n_in": 395,
+        "n_out": 17
+    },
+    {
+        "question": "What is the visual description of <c2,CAM_FRONT,893.3,456.7>?",
+        "answer": "White van.",
+        "qtype": "perception",
+        "frame_token": "f317f943545d4e3086bf375c93ff8dff",
+        "pred": "The image shows a parking lot with a white van parked in it. The van is located in the middle of the lot, and there are no other vehicles visible in the image. The parking lot is surrounded by a concrete sidewalk and a row of trees. The sky is clear and blue, indicating a sunny day.",
+        "latency_s": 5.244579484000042,
+        "n_in": 410,
+        "n_out": 64
+    },
+    {
+        "question": "What is the visual description of <c3,CAM_FRONT_LEFT,1044.2,571.7>?",
+        "answer": "The visual description of <c3,CAM_FRONT_LEFT,1044.2,571.7> is a person riding a bicycle.",
+        "qtype": "perception",
+        "frame_token": "5402901ebb5d49ffb52d63cb955ad5eb",
+        "pred": "The image shows a bridge with a metal railing and a white structure in the background. The bridge appears to be made of metal and has a modern design. The railing is made of metal and has a metallic finish. The white structure in the background is not clearly identifiable, but it appears to be a tall, cylindrical object",
+        "latency_s": 5.428202198000008,
+        "n_in": 412,
+        "n_out": 64
+    },
+    {
+        "question": "Will <c2,CAM_FRONT_LEFT,870.0,583.7> be in the moving direction of <c1,CAM_FRONT,429.2,633.3>?",
+        "answer": "Yes.",
+        "qtype": "prediction",
+        "frame_token": "9c753beaf5f0404c994c036b4aa8f32a",
+        "pred": "The image shows a street scene with several cars parked along the curb. The car in the foreground is white and appears to be moving in the direction of the camera. The other cars are stationary or moving in the opposite direction.",
+        "latency_s": 4.349048410000023,
+        "n_in": 431,
+        "n_out": 46
+    },
+    {
+        "question": "Would <c3,CAM_FRONT,339.2,520.0> be in the moving direction of the ego vehicle?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "fe3f653e1e274ed799a24bacbf97575d",
+        "pred": "Based on the image, the camera is positioned at a slight angle, and the perspective suggests that the camera is moving forward. Therefore, the answer is yes, the camera would be in the moving direction of the ego vehicle.",
+        "latency_s": 4.374437234999959,
+        "n_in": 415,
+        "n_out": 46
+    },
+    {
+        "question": "Except for the ego vehicle, what object would consider <c2,CAM_FRONT,685.8,512.5> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "1dd962af86834ba08769865f88a3e92a",
+        "pred": "The most relevant object to consider for the ego vehicle would be the yellow line on the road, as it is a common feature in urban roads and is used to indicate a lane change or a specific direction.",
+        "latency_s": 4.093695942000068,
+        "n_in": 422,
+        "n_out": 42
+    },
+    {
+        "question": "What is the priority of the objects that the ego vehicle should consider?(in descending order)",
+        "answer": "The priority of the objects that the ego vehicle should consider, in descending order, is <c2,CAM_FRONT,1176.7,517.5>, <c1,CAM_FRONT,764.2,489.2>, <c4,CAM_FRONT,854.2,457.5>, <c3,CAM_FRONT_LEFT,482.1,641.3>, <c6,CAM_FRONT_LEFT,995.8,530.8>, <c5,CAM_BACK,813.3,687.5>.",
+        "qtype": "planning",
+        "frame_token": "74a78e796583427782b7d854389290b9",
+        "pred": "1. Pedestrians: The pedestrian crossing is the priority for the ego vehicle to consider.\n2. Vehicles: The vehicles on the road are also important to consider.\n3. Traffic lights: The traffic lights at the intersection are crucial for the ego vehicle to follow the traffic rules.\n4. Other vehicles: The vehicles",
+        "latency_s": 5.372256783000012,
+        "n_in": 403,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c5,CAM_BACK,265.8,478.3> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "baa013dbb58c4e4d8e2d766353decfa8",
+        "pred": "The probability of colliding with the car at <c5,CAM_BACK,265.8,478.3> after the ego vehicle goes straight and keeps the same speed is 0.0.",
+        "latency_s": 4.374963976999879,
+        "n_in": 424,
+        "n_out": 46
+    },
+    {
+        "question": "What is the observed status of object <c5,CAM_BACK,272.0,674.2>?",
+        "answer": "Stationary.",
+        "qtype": "perception",
+        "frame_token": "78a7375336c34b8bb81942f4f744d6f0",
+        "pred": "The observed status of object <c5,CAM_BACK,272.0,674.2> is a white truck with a box on the back, driving on a wet road.",
+        "latency_s": 4.095220113000096,
+        "n_in": 411,
+        "n_out": 42
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c5,CAM_FRONT,97.5,688.3>? Why take this action and what's the probability?",
+        "answer": "The action is to keep going at the same speed. The reason is that there is no safety issue. The probability is high.",
+        "qtype": "planning",
+        "frame_token": "bf11b89e85aa4900818e26ce30ccd4f6",
+        "pred": "The ego vehicle is currently stopped at a traffic light, and the traffic light is showing a green light. Based on the traffic light, the ego vehicle can proceed through the intersection.\n\nThe probability of the ego vehicle proceeding through the intersection is 100%, as the traffic light is showing a green light, which means",
+        "latency_s": 5.41723117000015,
+        "n_in": 422,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving slowly.",
+        "qtype": "behavior",
+        "frame_token": "a02918af3c62447dbb9de1d0e0c56aa6",
+        "pred": "The ego vehicle is currently stationary on the road, facing the building in the background. It appears to be waiting for the traffic light to change or for the driver to signal to proceed. The road is clear, and there are no visible obstacles or hazards in the immediate vicinity. The driver should prepare to move forward when the",
+        "latency_s": 5.304095615000051,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "Which lanes are each important object on in the scene?",
+        "answer": "<c3,CAM_BACK,1357.0,599.2> is in the left lane and <c4,CAM_FRONT_LEFT,657.5,711.1> is also in the left lane.",
+        "qtype": "perception",
+        "frame_token": "75e1bed6787b45bf89f4a5a630bdf8c0",
+        "pred": "In the image, the important objects and their lanes are as follows:\n\n1. **Black Car**: The black car is on the right side of the road, driving in the lane marked with a white dashed line.\n2. **Black Van**: The black van is on the left side of the road, driving in the",
+        "latency_s": 5.389669107000145,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c5,CAM_BACK,874.2,589.2>? Why take this action and what's the probability?",
+        "answer": "The action is to keep going at the same speed. The reason is to follow the traffic rules, which has a high probability.",
+        "qtype": "planning",
+        "frame_token": "88e5ef09515d413f84fa21b087065420",
+        "pred": "The ego vehicle is currently at a traffic light, and the light is green. Based on the given action, the ego vehicle should proceed through the intersection.\n\n**Reasoning:**\n1. **Traffic Light**: The light is green, indicating that it is safe to proceed.\n2. **Safety**: The light is green",
+        "latency_s": 5.466516576999993,
+        "n_in": 423,
+        "n_out": 64
+    },
+    {
+        "question": "What is the observed status of object <c3,CAM_FRONT_RIGHT,165.0,420.0>?",
+        "answer": "Stationary.",
+        "qtype": "perception",
+        "frame_token": "fe28cf9497764110b353b6ad307d54db",
+        "pred": "The observed status of the object <c3,CAM_FRONT_RIGHT,165.0,420.0> is a traffic light.",
+        "latency_s": 3.581916409000087,
+        "n_in": 412,
+        "n_out": 32
+    },
+    {
+        "question": "Is <c1,CAM_FRONT,253.3,478.3> an object that the ego vehicle should consider in the current scene?",
+        "answer": "No.",
+        "qtype": "planning",
+        "frame_token": "d42aea2572994e80a18415154b3ac119",
+        "pred": "The object you are referring to is likely a streetlight or a lamp post. It is not an object that the ego vehicle should consider in the current scene. The ego vehicle is currently moving on a road, and the streetlight is not in the immediate path of the vehicle.",
+        "latency_s": 4.956105841999943,
+        "n_in": 418,
+        "n_out": 57
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c4,CAM_FRONT_LEFT,996.7,530.0>? Why take this action and what's the probability?",
+        "answer": "The action is to keep going at the same speed. The reason is that there is no safety issue. The probability is high.",
+        "qtype": "planning",
+        "frame_token": "e8be723e114a4e309e6cca40c8ea4e17",
+        "pred": "The ego vehicle can take the action of turning right at the intersection. This action is likely to be taken because the road is straight and there are no visible obstacles or traffic in the immediate vicinity. Turning right would allow the vehicle to continue its journey along the road without any obstructions or potential hazards. The probability of taking",
+        "latency_s": 5.385881021999921,
+        "n_in": 424,
+        "n_out": 64
+    },
+    {
+        "question": "What is the moving status of object <c1,CAM_BACK,1271.7,565.8>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "2fac0e00756c4379aa2499d34ab0f1cd",
+        "pred": "The object <c1,CAM_BACK,1271.7,565.8> is a car that is currently moving.",
+        "latency_s": 3.511691692000113,
+        "n_in": 412,
+        "n_out": 31
+    },
+    {
+        "question": "What object would consider <c2,CAM_BACK,725.4,510.9> to be most relevant to its decision?",
+        "answer": "<c1,CAM_BACK,854.2,511.7>.",
+        "qtype": "prediction",
+        "frame_token": "9c0b87b4d34f47a393e620588298501c",
+        "pred": "The object that would consider the camera position (C2, CAM_BACK, 725.4, 510.9) to be most relevant is the fire hydrant located on the right side of the road.",
+        "latency_s": 4.419442118999996,
+        "n_in": 416,
+        "n_out": 48
+    },
+    {
+        "question": "What's your comment on this scene?",
+        "answer": "The scene lighting is relatively dark, worth noting.",
+        "qtype": "planning",
+        "frame_token": "b728e1ed7f8649e7b39f840bc3a1031b",
+        "pred": "The scene you've described appears to be taken from the perspective of a driver on a dark, rainy night on a multi-lane road. The streetlights are providing minimal illumination, and the road is wet, which could make driving challenging. The presence of other vehicles in the distance suggests that the road is not completely empty",
+        "latency_s": 5.40261876999989,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "Will <c2,CAM_FRONT,882.5,586.7> be in the moving direction of <c1,CAM_FRONT_RIGHT,492.5,512.5>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "d4b84e9767a6435bb90bad4cc47b4395",
+        "pred": "Based on the image, it is not possible to determine the direction in which <c2,CAM_FRONT,882.5,586.7> is moving. The image only shows a static view of the area.",
+        "latency_s": 4.644270184000106,
+        "n_in": 431,
+        "n_out": 49
+    },
+    {
+        "question": "What object should the ego vehicle notice first when the ego vehicle is getting to the next possible location? What is the state of the object that is first noticed by the ego vehicle and what action should the ego vehicle take? What object should the ego vehicle notice second when the ego vehicle is getting to the next possible location? What is the state of the object perceived by the ego vehicle as second and what action should the ego vehicle take? What object should the ego vehicle notice third? What is the state of the object perceived by the ego vehicle as third and what action should the ego vehicle take?",
+        "answer": "Firstly notice that <c3,CAM_FRONT,817.4,693.9>. The object is stationary, so the ego vehicle should take no action. Secondly, notice that <c4,CAM_BACK,890.2,510.0>. The object is also stationary, so the ego vehicle should take no action. Thirdly, notice that <c5,CAM_FRONT,1492.5,560.8>. The object is moving ahead, so the ego vehicle should take no action.",
+        "qtype": "prediction",
+        "frame_token": "3fad9ea6895244ceaf1b0306e02eadda",
+        "pred": "When the ego vehicle is getting to the next possible location, the first object the ego vehicle should notice is the car in front of it. The car in front is moving towards the ego vehicle, and the ego vehicle should prepare to merge into the lane of the car in front. The state of the object perceived by the",
+        "latency_s": 5.459915297999942,
+        "n_in": 504,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c3,CAM_FRONT_LEFT,1078.9,413.7> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "3c313f517d6b4d5bafb8929ddd7b46fe",
+        "pred": "The probability of colliding with the truck at the given coordinates is 0.",
+        "latency_s": 2.7292158289999406,
+        "n_in": 426,
+        "n_out": 17
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving very fast.",
+        "qtype": "behavior",
+        "frame_token": "784303bcdceb4f6eb87ba7ef4abebe99",
+        "pred": "The ego vehicle is traveling on a two-lane road with a median strip. The road is currently clear of any construction or traffic. The traffic appears to be moving smoothly, with no visible congestion or delays. The road is well-lit, and the weather looks clear and sunny. Based on this information, the ego",
+        "latency_s": 5.199434940999936,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the priority of the objects that the ego vehicle should consider?(in descending order)",
+        "answer": "<c1,CAM_FRONT,304.2,541.7>, <c3,CAM_FRONT,828.3,509.2>, <c2,CAM_FRONT,913.3,490.8>.",
+        "qtype": "planning",
+        "frame_token": "022b65e3be30420abda7edbff9f521f5",
+        "pred": "1. Safety: The priority of the objects that the ego vehicle should consider is safety. This includes avoiding collisions with other vehicles, pedestrians, and any obstacles on the road.\n\n2. Traffic: The ego vehicle should also consider the traffic rules and regulations in the area. This includes following traffic lights, maintaining a safe speed",
+        "latency_s": 5.445838574999925,
+        "n_in": 403,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the pedestrians that are to the front of the ego car?",
+        "answer": "Two of the pedestrians are moving, and one is standing.",
+        "qtype": "perception",
+        "frame_token": "1662ec71669e497db3b0e7c2fa48356f",
+        "pred": "The pedestrians in the front of the ego car are not visible in the image.",
+        "latency_s": 2.6817650500001946,
+        "n_in": 402,
+        "n_out": 17
+    },
+    {
+        "question": "What is the future state of <c2,CAM_BACK,876.7,490.0>?",
+        "answer": "Keep going straight.",
+        "qtype": "prediction",
+        "frame_token": "73453f3391514f41b0e67b0b00deb377",
+        "pred": "The image shows a rainy day with fog or mist on the street. The street is wet, and there are vehicles on the road. The buildings in the background are partially obscured by the fog.",
+        "latency_s": 3.8542314390001593,
+        "n_in": 410,
+        "n_out": 40
+    },
+    {
+        "question": "What is the probability of colliding with <c2,CAM_FRONT,340.0,500.8> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "851571952b6c44e2b54343a39ed52ee8",
+        "pred": "The probability of colliding with the truck is 0.",
+        "latency_s": 2.5116874080001708,
+        "n_in": 424,
+        "n_out": 13
+    },
+    {
+        "question": "What object would consider <c4,CAM_BACK_RIGHT,964.5,569.5> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "378a3a3e9af346308ab9dff8ced46d9c",
+        "pred": "The object that would consider the vehicle in the image to be most relevant is the orange traffic cone. This cone is typically used to mark a specific area or to indicate a lane change or a construction zone. The cone is placed on the road, and its position suggests that it is being used to guide or direct traffic in",
+        "latency_s": 5.2466141419999985,
+        "n_in": 417,
+        "n_out": 64
+    },
+    {
+        "question": "What is the observed status of object <c3,CAM_FRONT_LEFT,1475.8,502.5>?",
+        "answer": "Stationary.",
+        "qtype": "perception",
+        "frame_token": "5ecae881ff56486d83c0eb747dca9269",
+        "pred": "The observed status of the object <c3,CAM_FRONT_LEFT,1475.8,502.5> is a traffic light.",
+        "latency_s": 3.6337995029998638,
+        "n_in": 413,
+        "n_out": 33
+    },
+    {
+        "question": "What object would consider <c2,CAM_FRONT_LEFT,1048.3,513.3> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "c42eec2e6901462ca66b926d1154cc44",
+        "pred": "The object that would consider the camera at <c2,CAM_FRONT_LEFT,1048.3,513.3> to be most relevant is the traffic light.",
+        "latency_s": 3.9069707200001176,
+        "n_in": 418,
+        "n_out": 39
+    },
+    {
+        "question": "Are there parked trucks to the front of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "e935d2f7a96b42738852006fdc446ab1",
+        "pred": "There is no truck visible in the image.",
+        "latency_s": 2.328853927999944,
+        "n_in": 397,
+        "n_out": 10
+    },
+    {
+        "question": "Identify all the traffic elements in the front view, categorize them, determine their status, and predict the bounding box around each one. The output should be a list formatted as (c, s, x1, y1, x2, y2), where c represents the category, s denotes the status, and x1, y1, x2, y2 are the offsets of the top-left and bottom-right corners of the box relative to the center point.",
+        "answer": "There are three traffic elements in the front view. The information of these traffic elements is [(road sign, go straight, 809.96, 567.25, 869.46, 608.93), (road sign, turn left, 809.96, 567.25, 869.46, 608.93), (road sign, go straight, 1054.36, 538.39, 1082.1, 562.52)].",
+        "qtype": "perception",
+        "frame_token": "1d0a8f5347c7447cb5e4d3f1ecf6469f",
+        "pred": "Here is the list of traffic elements identified in the front view of the image, categorized, and their status:\r\n\r\n1. Street light: c=1, s=On, x1=200, y1=100, x2=220, y2=120\r\n2",
+        "latency_s": 5.333196612999927,
+        "n_in": 481,
+        "n_out": 64
+    },
+    {
+        "question": "Are there parked trucks to the back right of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "d3a9133fae964342a27fa50fc701f0a3",
+        "pred": "No, there are no parked trucks visible in the image.",
+        "latency_s": 2.4491192960001626,
+        "n_in": 398,
+        "n_out": 13
+    },
+    {
+        "question": "What is the visual description of <c2,CAM_BACK_LEFT,435.0,575.0>?",
+        "answer": "A man wearing a white shirt.",
+        "qtype": "perception",
+        "frame_token": "7f4dc2ad6f6f4bd8807ae0b5a755cff5",
+        "pred": "The image shows a street scene with a pedestrian crossing and a grassy area. There are trees and a lamp post visible in the background.",
+        "latency_s": 3.256978510000181,
+        "n_in": 411,
+        "n_out": 29
+    },
+    {
+        "question": "Would <c4,CAM_BACK_RIGHT,1330.8,530.8> be in the moving direction of the ego vehicle?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "ecc288c7de6746348af26a0b368a945d",
+        "pred": "No, <c4,CAM_BACK_RIGHT,1330.8,530.8> is not in the moving direction of the ego vehicle. The ego vehicle is moving towards the right side of the image, while <c4,CAM_BACK_RIGHT,1330.8,5",
+        "latency_s": 5.452646220999895,
+        "n_in": 417,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the motorcycles that are to the back left of the ego car?",
+        "answer": "Two motorcycles are without riders.",
+        "qtype": "perception",
+        "frame_token": "d0c55f09f1c44647b2d6b2cd6b7ac7fd",
+        "pred": "The motorcycles that are to the back left of the ego car are parked and not in motion.",
+        "latency_s": 2.8657013239999287,
+        "n_in": 403,
+        "n_out": 20
+    },
+    {
+        "question": "Are there moving pedestrians to the back of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "8fc8d97d3bd54c87bf5f92d5f8bcd226",
+        "pred": "There are no pedestrians visible in the image.",
+        "latency_s": 2.1697211610000977,
+        "n_in": 397,
+        "n_out": 10
+    },
+    {
+        "question": "Except for the ego vehicle, what object would consider <c1,CAM_FRONT,420.0,527.5> to be most relevant to its decision?",
+        "answer": "<c3,CAM_BACK,808.3,609.2>.",
+        "qtype": "prediction",
+        "frame_token": "a385bb47325647bd804731c389a96097",
+        "pred": "The most relevant object to consider for the ego vehicle would be the yellow truck parked on the left side of the road.",
+        "latency_s": 2.9972204059999967,
+        "n_in": 422,
+        "n_out": 25
+    },
+    {
+        "question": "Are there standing pedestrians to the front right of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "e566f49cf37b40f2932e92a692fd45e0",
+        "pred": "There is no existence of pedestrians in the image.",
+        "latency_s": 2.364211007999984,
+        "n_in": 398,
+        "n_out": 11
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is slightly steering to the left. The ego vehicle is driving fast.",
+        "qtype": "behavior",
+        "frame_token": "47e23e5c27c748a28bbe0863125383e9",
+        "pred": "The ego vehicle is currently stopped at a traffic light, waiting for the green light to change. The traffic light is currently red, indicating that the vehicle should not proceed. The road markings show that the vehicle should continue straight or turn left. The traffic light is located on the right side of the road, and the road",
+        "latency_s": 5.118426936000105,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the observed status of object <c3,CAM_FRONT_LEFT,453.3,662.5>?",
+        "answer": "Stationary.",
+        "qtype": "perception",
+        "frame_token": "001d63f61c024f8bb791acbfa4628249",
+        "pred": "The observed status of the object <c3,CAM_FRONT_LEFT,453.3,662.5> is a bus stop.",
+        "latency_s": 3.5664923550000367,
+        "n_in": 412,
+        "n_out": 32
+    },
+    {
+        "question": "In this scenario, what are dangerous actions to take for the ego vehicle?",
+        "answer": "Slightly offset to the left.",
+        "qtype": "planning",
+        "frame_token": "67dee47149064324afa53e134fa40cf9",
+        "pred": "In the image, the ego vehicle is approaching an intersection with a pedestrian crossing. The dangerous actions for the ego vehicle include:\n\n1. **Not yielding to pedestrians**: The pedestrian crossing is marked with a blue circular sign with a white arrow pointing left. The ego vehicle should yield to the pedestrians to ensure their safety.\n2",
+        "latency_s": 5.3071746190000795,
+        "n_in": 400,
+        "n_out": 64
+    },
+    {
+        "question": "Are there traffic cones to the back right of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "4fab01b54ffb4cb292f36a9e37d6042e",
+        "pred": "There is no existence of traffic cones in the image description.",
+        "latency_s": 2.4797303390000707,
+        "n_in": 398,
+        "n_out": 13
+    },
+    {
+        "question": "Are there barriers to the front of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "405ac7d88c1840c8af4e30fd4512709e",
+        "pred": "There is no existence of barriers in the image.",
+        "latency_s": 2.2558463210000355,
+        "n_in": 396,
+        "n_out": 11
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving fast.",
+        "qtype": "behavior",
+        "frame_token": "9e8cf198200d45b8a376f28df6a6bf34",
+        "pred": "The behavior of the ego vehicle in this image is likely to be driving on a straight road with no immediate traffic or obstacles. The road appears to be well-maintained and free of any significant obstructions. The presence of trees and greenery on both sides of the road suggests that the road is designed for pedestrian and",
+        "latency_s": 5.221151668000175,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What are the important objects in the current scene? Those objects will be considered for the future reasoning and driving decision.",
+        "answer": "There is a pedestrian to the front right of the ego vehicle, a black car to the back of the ego vehicle, a black SUV to the back of the ego vehicle, a silver business car to the front right of the ego vehicle, and a green light to the front of the ego vehicle. The IDs of these objects are <c1,CAM_FRONT_RIGHT,781.7,619.2>, <c2,CAM_BACK,737.5,631.7>, <c3,CAM_BACK,720.8,521.7>, <c4,CAM_FRONT_RIGHT,500.8,510.8>, and <c5,CAM_FRONT,969.2,310.0>.",
+        "qtype": "perception",
+        "frame_token": "9b1da0c8c95c4800b7bb71c4bf2a8295",
+        "pred": "In the current scene, the important objects include:\n\n1. **Raindrops**: The raindrops are visible on the wet road surface, indicating that it is currently raining.\n2. **Buildings**: There are several buildings visible in the background, including a blue building on the left and a red brick building on the right",
+        "latency_s": 5.474559694000163,
+        "n_in": 408,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the truck that is to the back left of the ego car?",
+        "answer": "The truck to the back left of the ego car is moving.",
+        "qtype": "perception",
+        "frame_token": "755c2654f2f2441a97b5e62077686d57",
+        "pred": "The truck that is to the back left of the ego car is moving forward.",
+        "latency_s": 2.725578915999904,
+        "n_in": 403,
+        "n_out": 17
+    },
+    {
+        "question": "Is <c3,CAM_FRONT,839.2,492.5> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "95401685545848eaa381586b9a616519",
+        "pred": "The object in the image is a traffic sign. It is positioned on the right side of the road, near the construction barriers.",
+        "latency_s": 3.204614399000093,
+        "n_in": 413,
+        "n_out": 27
+    },
+    {
+        "question": "What are objects to the back of the ego car?",
+        "answer": "There are three traffic cones behind the ego car.",
+        "qtype": "perception",
+        "frame_token": "a03bd30fe2b04037a95510ca2d88fda8",
+        "pred": "The objects to the back of the ego car in the image are:\n\n1. A white car\n2. A black car\n3. A white truck\n4. A white van\n5. A white SUV",
+        "latency_s": 4.239617326000143,
+        "n_in": 396,
+        "n_out": 44
+    },
+    {
+        "question": "What is the priority of the objects that the ego vehicle should consider?(in descending order)",
+        "answer": "The priority of the objects that the ego vehicle should consider, in descending order, is <c2,CAM_FRONT,995.8,505.8>, <c4,CAM_FRONT,602.4,391.0>, <c1,CAM_FRONT_LEFT,489.3,621.9>, <c3,CAM_BACK,865.8,620.0>.",
+        "qtype": "planning",
+        "frame_token": "ac9061c572da4ff18d246d468a885462",
+        "pred": "1. Pedestrians: The pedestrian crossing is the priority for the ego vehicle to consider.\n2. Vehicles: The vehicles on the road are also important to consider, as they may need to yield to the pedestrian crossing.\n3. Traffic lights: The traffic lights at the intersection are crucial for the ego vehicle to follow",
+        "latency_s": 5.454463056000122,
+        "n_in": 403,
+        "n_out": 64
+    },
+    {
+        "question": "Is it necessary for the ego vehicle to take <c1,CAM_FRONT,782.5,833.6> into account?",
+        "answer": "Yes.",
+        "qtype": "planning",
+        "frame_token": "8d50d284e3a94262a2c27caf2a365fb8",
+        "pred": "The image shows a construction site with traffic cones and barriers, indicating that the road is currently closed for maintenance or repair. The ego vehicle is approaching the construction site, and it is important for the ego vehicle to take into account the construction work to ensure safety and avoid any accidents.\n\nHere are some steps the ego vehicle can",
+        "latency_s": 5.462986031000128,
+        "n_in": 416,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving fast.",
+        "qtype": "behavior",
+        "frame_token": "19f2260e5eae43da9c777d2a6db11c9a",
+        "pred": "The behavior of the ego vehicle in this image is likely to be cautious and attentive to the construction zone ahead. The presence of orange traffic cones and barriers suggests that the road is being worked on, and the driver should be prepared to slow down and be aware of any changes in the road conditions or traffic flow. It is",
+        "latency_s": 5.4329351930000485,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the car that is to the back of the ego car?",
+        "answer": "One car is moving.",
+        "qtype": "perception",
+        "frame_token": "e75407b5713b48c886acb18779c8c1fd",
+        "pred": "The car to the back of the ego car is a bus.",
+        "latency_s": 2.5718037760000243,
+        "n_in": 402,
+        "n_out": 14
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c3,CAM_FRONT,624.2,537.5>? Why take this action and what's the probability?",
+        "answer": "The action is to brake gently to a stop. The reason for taking this action is to avoid a collision, which has a high probability.",
+        "qtype": "planning",
+        "frame_token": "f0630f2ae644400ebf46877fc7313b25",
+        "pred": "The ego vehicle is currently at a red light at an intersection. Based on the given action, the ego vehicle should proceed through the intersection. This action is taken because the traffic light is red, and the ego vehicle must wait for it to change to green before proceeding. The probability of taking this action is high, as",
+        "latency_s": 5.313557293000031,
+        "n_in": 423,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving slowly.",
+        "qtype": "behavior",
+        "frame_token": "fbc59c0d59e84264a1f7f1c2103818cf",
+        "pred": "The ego vehicle is currently stopped at a traffic light, waiting for the green light to change. The traffic light is currently showing green, so the ego vehicle should proceed through the intersection.",
+        "latency_s": 3.890781267999955,
+        "n_in": 393,
+        "n_out": 38
+    },
+    {
+        "question": "What object would consider <c2,CAM_FRONT_LEFT,683.7,486.1> to be most relevant to its decision?",
+        "answer": "The ego vehicle.",
+        "qtype": "prediction",
+        "frame_token": "5b8db833f04e4ac09ff17b8da853c8c5",
+        "pred": "The object that would be most relevant to the decision is the traffic light.",
+        "latency_s": 2.676666370000021,
+        "n_in": 417,
+        "n_out": 16
+    },
+    {
+        "question": "What are the important objects in the current scene? Those objects will be considered for the future reasoning and driving decision.",
+        "answer": "There is a white sedan to the front of the ego vehicle, a white sedan to the back right of the ego vehicle, and a black sedan to the front of the ego vehicle. The IDs of these objects are <c1,CAM_FRONT,629.2,500.0>, <c2,CAM_BACK_RIGHT,639.9,667.5>, and <c3,CAM_FRONT,958.2,495.6>.",
+        "qtype": "perception",
+        "frame_token": "599076c9550f483084346be8ee466194",
+        "pred": "In the image, there are several important objects that can be considered for the future reasoning and driving decision:\n\n1. **Buildings**: There are several buildings along the street, including a large red brick building on the right side and a pink building on the left side. These buildings could be commercial or residential structures.\n\n2",
+        "latency_s": 5.229359007999847,
+        "n_in": 408,
+        "n_out": 64
+    },
+    {
+        "question": "Are <c4,CAM_FRONT,662.5,532.5> and <c5,CAM_FRONT,657.8,484.2> traffic signs?",
+        "answer": "Neither is a traffic sign.",
+        "qtype": "prediction",
+        "frame_token": "17e2c5b3278046ed8b0dfb81871c851a",
+        "pred": "I'm sorry, but I cannot provide information about traffic signs as it is not relevant to the image. If you have any other questions or need assistance with something else, please let me know!",
+        "latency_s": 4.038001055999985,
+        "n_in": 428,
+        "n_out": 40
+    },
+    {
+        "question": "Which lanes are each important object on in the scene?",
+        "answer": "<c2,CAM_BACK,852.5,527.5> is on the ego lane, and <c3,CAM_FRONT,512.0,623.3> is on the left lane.",
+        "qtype": "perception",
+        "frame_token": "5fbf646e371a44fcb6ebd6b9e6fa0f1f",
+        "pred": "In the image, the important objects and their lanes are as follows:\n\n1. **Pedestrians**:\n   - **Lane**: The pedestrian crossing area.\n   - **Significance**: The pedestrians are crossing the street, which is the main focus of the image.\n\n2. **Traffic Lights**:\n   - **",
+        "latency_s": 5.427729004000184,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is not moving.",
+        "qtype": "behavior",
+        "frame_token": "07d09f687a7c494fa8237c511fea0fe8",
+        "pred": "The behavior of the ego vehicle in the image is not clear due to the lack of visible information about the vehicle's movement or direction. However, based on the image, it appears that the ego vehicle is stationary or moving slowly, as there are no visible signs of acceleration or braking. The presence of a traffic light in",
+        "latency_s": 5.364273720000028,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving fast.",
+        "qtype": "behavior",
+        "frame_token": "dbdf17b7ecee4f4a8daffb8328bc806e",
+        "pred": "In the image, the road is wet, indicating recent or ongoing rain. The traffic appears to be calm, with no visible congestion or accidents. The weather conditions suggest that the road is wet, which could affect the behavior of the ego vehicle. Here are some possible behaviors:\n\n1. **Slowing Down**: The driver",
+        "latency_s": 5.474609879999889,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "Would <c3,CAM_FRONT_RIGHT,1235.8,534.2> be in the moving direction of the ego vehicle?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "009f371a69a441398835c30f1e5a4119",
+        "pred": "Based on the image, it appears that the ego vehicle is moving in the direction of the left side of the image. The sign on the left side of the image indicates the direction to the right, which is the opposite direction of the ego vehicle's movement. Therefore, <c3,CAM_FRONT_RIGHT,12",
+        "latency_s": 5.3729579129999365,
+        "n_in": 417,
+        "n_out": 64
+    },
+    {
+        "question": "Is there any traffic element in the front view?",
+        "answer": "Yes, there are traffic elements in the front view.",
+        "qtype": "perception",
+        "frame_token": "96727d1473e947bab281461ccbb0ab6f",
+        "pred": "Yes, there is traffic in the front view. There are several cars visible in the image, including a FedEx truck and a truck with the word \"tex\" on it.",
+        "latency_s": 3.7861222480000833,
+        "n_in": 395,
+        "n_out": 36
+    },
+    {
+        "question": "Are there moving pedestrians to the front of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "7f32be25afaa443b835caa40b5e19b80",
+        "pred": "In the image, there are several pedestrians in the foreground. They appear to be walking towards the camera, and they are positioned in front of the ego car.",
+        "latency_s": 3.6132703390001097,
+        "n_in": 397,
+        "n_out": 33
+    },
+    {
+        "question": "Would <c6,CAM_FRONT_RIGHT,42.5,595.0> be in the moving direction of the ego vehicle?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "07fba93e934a49fa8d12daf0ccbcf372",
+        "pred": "The car in the image is moving towards the right side of the frame.",
+        "latency_s": 2.637936064000087,
+        "n_in": 415,
+        "n_out": 16
+    },
+    {
+        "question": "Are there bicycles with riders to the back left of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "19ab110db4324b9b8d804dfbfe6726ed",
+        "pred": "There is no existence of bicycles or riders in the image description.",
+        "latency_s": 2.435300225999981,
+        "n_in": 399,
+        "n_out": 14
+    },
+    {
+        "question": "What are objects to the front of the ego car?",
+        "answer": "There are many traffic cones, barriers, three cars, and many pedestrians in front of the ego car.",
+        "qtype": "perception",
+        "frame_token": "0a3ee02aeeee4f699776300f25862006",
+        "pred": "In the image, there are several objects in front of the ego car. These include:\n\n1. **Traffic cones**: There are several orange and white traffic cones placed on the road. These cones are typically used to mark lanes, restrict access, or indicate a specific area.\n\n2. **Barriers**: There are concrete",
+        "latency_s": 5.303937115000053,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "What is the target action of the ego vehicle?",
+        "answer": "Go straight.",
+        "qtype": "planning",
+        "frame_token": "14ac9c6105c84759a09bbb8804f4291a",
+        "pred": "The target action of the ego vehicle is to turn right.",
+        "latency_s": 2.4582806670000537,
+        "n_in": 395,
+        "n_out": 13
+    },
+    {
+        "question": "Will <c3,CAM_BACK_LEFT,870.2,668.5> be in the moving direction of <c2,CAM_FRONT_LEFT,1266.7,421.7>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "e34cc7bd436940aba3d9782aef1b66a2",
+        "pred": "The image shows a rainy day with a cloudy sky and raindrops on the ground. The traffic lights are red, and there is a truck in the foreground. The scene appears to be an intersection with a few cars parked along the street.",
+        "latency_s": 4.378503476000105,
+        "n_in": 433,
+        "n_out": 49
+    },
+    {
+        "question": "Based on the observations of <c2,CAM_BACK,845.0,524.2>, what are possible actions to be taken by <c1,CAM_FRONT_RIGHT,444.2,594.2>? What is the reason?",
+        "answer": "The action is to remain stationary, and the reason is to maintain a safe distance.",
+        "qtype": "prediction",
+        "frame_token": "84aa26374a5c4dda8d757d4a4e6e2335",
+        "pred": "The actions that can be taken by <c1,CAM_FRONT_RIGHT,444.2,594.2> are to slow down and drive carefully. The reason is that the road is narrow and there are trees on the left side, which could make it difficult to see or pass other vehicles.",
+        "latency_s": 5.3349847599999976,
+        "n_in": 442,
+        "n_out": 64
+    },
+    {
+        "question": "Is <c2,CAM_BACK,632.3,672.5> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "cd6689694a9940b5b022fc5e970a5820",
+        "pred": "The image shows a traffic light at an intersection. The traffic light is a standard traffic signal, which is used to control the flow of traffic at intersections. It is not a road barrier.",
+        "latency_s": 3.9343419619999622,
+        "n_in": 413,
+        "n_out": 39
+    },
+    {
+        "question": "Are there bicycles without riders to the front right of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "4361a9f6061a4ef7b974939f6440b6f7",
+        "pred": "There is no existence of bicycles in the image.",
+        "latency_s": 2.3683923510000113,
+        "n_in": 399,
+        "n_out": 11
+    },
+    {
+        "question": "What is the visual description of <c6,CAM_FRONT,953.3,544.2>?",
+        "answer": "Gray van.",
+        "qtype": "perception",
+        "frame_token": "dc6765726bb343dc9e41134e0fdaa784",
+        "pred": "The image shows a street scene with several people walking on the sidewalk. The street is lined with tall buildings on both sides, and there are vehicles and pedestrians visible. The sky appears to be overcast.",
+        "latency_s": 3.9365260649999527,
+        "n_in": 410,
+        "n_out": 42
+    },
+    {
+        "question": "What is the probability of colliding with <c3,CAM_FRONT,1135.8,440.8> after the ego vehicle steps on the brakes?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "fbf69375a7ed43a0855d8f76513bc004",
+        "pred": "The probability of colliding with the truck is 0.",
+        "latency_s": 2.512209703000053,
+        "n_in": 422,
+        "n_out": 13
+    },
+    {
+        "question": "What object would consider <c4,CAM_FRONT,920.0,501.7> to be most relevant to its decision?",
+        "answer": "The ego vehicle.",
+        "qtype": "prediction",
+        "frame_token": "c4d74ebd68924876bf0331fdc501bed4",
+        "pred": "The object that would be most relevant to the decision is the \"SPMS\" sign on the building. This sign is likely to be relevant because it could provide information about the building's purpose, location, or history, which could be useful for the decision-making process.",
+        "latency_s": 4.758917551000195,
+        "n_in": 416,
+        "n_out": 55
+    },
+    {
+        "question": "What is the status of the cars that are to the front of the ego car?",
+        "answer": "Many cars are parked.",
+        "qtype": "perception",
+        "frame_token": "3c1e706f9477427a873ac626d6a11a48",
+        "pred": "The cars in front of the ego car are stopped at a traffic light.",
+        "latency_s": 2.644176859000254,
+        "n_in": 402,
+        "n_out": 16
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is steering to the right. The ego vehicle is driving with normal speed.",
+        "qtype": "behavior",
+        "frame_token": "8a009c674c60457da87f9386cbfee63a",
+        "pred": "The ego vehicle is a gray sedan driving on a wet road. Given the wet conditions, the vehicle may experience reduced traction and increased braking distance. The driver should maintain a safe following distance, reduce speed, and be prepared to stop if necessary. The road may also be slippery, so the driver should be cautious and avoid",
+        "latency_s": 5.3101173019999806,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c2,CAM_FRONT_RIGHT,620.7,485.0>? Why take this action and what's the probability?",
+        "answer": "The action is to slightly offset to the left in maneuvering. The reason is to avoid a collision, which has a high probability.",
+        "qtype": "planning",
+        "frame_token": "772d4ecf70a14ce6b2daaefd972d525d",
+        "pred": "The ego vehicle is currently facing a parking lot with a few cars parked in it. Based on the given coordinates (620.7, 485.0), the ego vehicle could take the action of turning right. This action is likely to be taken because the parking lot is on the right side of",
+        "latency_s": 5.424064642000303,
+        "n_in": 424,
+        "n_out": 64
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c3,CAM_FRONT,1292.5,606.7>? Why take this action and what's the probability?",
+        "answer": "The action is to remain stationary because there is no safety issue. The probability of this action is high.",
+        "qtype": "planning",
+        "frame_token": "cdca0e249bcd4712a033a728be1d8bb0",
+        "pred": "The ego vehicle is currently facing a parking lot with two blue containers in the foreground. Based on the given coordinates (1292.5, 606.7), the vehicle could potentially take the following actions:\n\n1. **Turn Left**: The vehicle could turn left to enter the parking lot.\n2",
+        "latency_s": 5.475564915999712,
+        "n_in": 424,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is not moving.",
+        "qtype": "behavior",
+        "frame_token": "382b846ba9dd4cdb93a55adab5b7bc2b",
+        "pred": "The behavior of the ego vehicle is to maintain a safe following distance and maintain a safe distance from the truck. The truck is moving in the opposite direction, so the ego vehicle should be prepared to stop if necessary. The truck is also moving at a slower speed, so the ego vehicle should be prepared to slow down if",
+        "latency_s": 5.426647756999955,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the cars that are to the front left of the ego car?",
+        "answer": "Many cars are parked, and one is moving.",
+        "qtype": "perception",
+        "frame_token": "2b099346de194a818717d7aa43b6cc01",
+        "pred": "The status of the cars to the front left of the ego car is that they are parked.",
+        "latency_s": 2.9422545120000905,
+        "n_in": 403,
+        "n_out": 20
+    },
+    {
+        "question": "Will <c3,CAM_FRONT_LEFT,1409.4,475.0> be in the moving direction of <c2,CAM_BACK,1362.5,490.8>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "69bc35440f5545169c6c29a713a138ce",
+        "pred": "The image shows a construction site with a large blue fence and some graffiti. There is a bus in the foreground, and a building with a sign that reads \"Innovate\" and \"Next Wave.\" The bus is moving towards the left side of the image.",
+        "latency_s": 4.658887065000272,
+        "n_in": 433,
+        "n_out": 54
+    },
+    {
+        "question": "What is the status of the pedestrians that are to the back of the ego car?",
+        "answer": "Two of the pedestrians are standing, and one is moving.",
+        "qtype": "perception",
+        "frame_token": "3b230acdd6d14b43b2e87d662f3e00bf",
+        "pred": "The pedestrians that are to the back of the ego car appear to be walking on the sidewalk.",
+        "latency_s": 2.8919839690001936,
+        "n_in": 402,
+        "n_out": 20
+    },
+    {
+        "question": "In this scenario, what are dangerous actions to take for the ego vehicle?",
+        "answer": "Keep going at the same speed, accelerate and go ahead, decelerate gradually without braking, slightly offset to the left, turn right, turn left, change to the right lane, change to the left lane, slightly offset to the right, and back up.",
+        "qtype": "planning",
+        "frame_token": "77d475aa166c493fab96acaffd53863e",
+        "pred": "In the scenario you described, the ego vehicle is stopped at a red light, and there are two other vehicles in the scene. The dangerous actions for the ego vehicle include:\n\n1. **Not stopping at the red light**: The ego vehicle is stopped at a red light, but it is not stopping at the appropriate time",
+        "latency_s": 5.325824915999874,
+        "n_in": 400,
+        "n_out": 64
+    },
+    {
+        "question": "What is the observed status of object <c1,CAM_FRONT_RIGHT,210.8,559.2>?",
+        "answer": "Moving.",
+        "qtype": "perception",
+        "frame_token": "8b42cdb43ffa4821b3e80a3f6b503290",
+        "pred": "The observed status of the object <c1,CAM_FRONT_RIGHT,210.8,559.2> is a person walking on the sidewalk.",
+        "latency_s": 3.707738636999693,
+        "n_in": 412,
+        "n_out": 35
+    },
+    {
+        "question": "Would <c1,CAM_FRONT_LEFT,1365.8,498.3> be in the moving direction of the ego vehicle?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "917070e0542d4247a20127032295c6e6",
+        "pred": "Based on the image, the car in the foreground is moving towards the right side of the image, while the cars in the background are moving towards the left side. Therefore, the car in the foreground is in the moving direction of the ego vehicle.",
+        "latency_s": 4.6866375159997915,
+        "n_in": 417,
+        "n_out": 51
+    },
+    {
+        "question": "Please describe the current scene.",
+        "answer": "There are two moving cars to the back of the ego car and one stationary pedestrian to the front left of the ego car.",
+        "qtype": "perception",
+        "frame_token": "0864eba56e9a488bbb032f4571313ab1",
+        "pred": "The image depicts a street scene with a pedestrian crossing. The road is divided into two lanes, with a pedestrian crossing marked by a yellow and black checkerboard pattern. The pedestrian crossing is located on the right side of the road, and there is a traffic light above it. The traffic light is currently red, indicating that",
+        "latency_s": 5.378721791000316,
+        "n_in": 391,
+        "n_out": 64
+    },
+    {
+        "question": "What is the probability of colliding with <c5,CAM_FRONT,1230.7,603.2> after the ego vehicle decelerates and goes straight?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "ca247d04ed2d49cdae62b8e1e11176ab",
+        "pred": "The probability of colliding with the car at <c5,CAM_FRONT,1230.7,603.2> after the ego vehicle decelerates and goes straight is 0.0.",
+        "latency_s": 4.392301110999597,
+        "n_in": 424,
+        "n_out": 46
+    },
+    {
+        "question": "What is the visual description of <c3,CAM_FRONT,598.3,508.3>?",
+        "answer": "Silver white sedan.",
+        "qtype": "perception",
+        "frame_token": "4ef9ad1612084acdba0f65bf62ce4868",
+        "pred": "The image shows a white box truck driving on a two-lane road with a pedestrian crossing sign visible on the right side of the road. The truck is traveling in the direction of the camera.",
+        "latency_s": 4.01095055299993,
+        "n_in": 410,
+        "n_out": 40
+    },
+    {
+        "question": "Which object is most likely to be occluded by <c3,CAM_BACK,900.0,539.2>? Would this object affect the ego vehicle? Based on this object, what action of the ego vehicle is dangerous?",
+        "answer": "None, no, none.",
+        "qtype": "prediction",
+        "frame_token": "883f8d77dc184d8480849b7ec156d496",
+        "pred": "The most likely object to be occluded by <c3,CAM_BACK,900.0,539.2> is the car on the right side of the road. This object would affect the ego vehicle because it is in the path of the car, potentially causing a collision if the car were",
+        "latency_s": 5.435824435999621,
+        "n_in": 436,
+        "n_out": 64
+    },
+    {
+        "question": "What object would consider <c1,CAM_BACK,1138.3,507.5> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "f7fb64937ce245a889126f85be998feb",
+        "pred": "The object that would be most relevant to the decision is the red fire hydrant located on the right side of the street.",
+        "latency_s": 3.2257198960001006,
+        "n_in": 417,
+        "n_out": 26
+    },
+    {
+        "question": "What are objects to the front of the ego car?",
+        "answer": "There are many cars, two trucks, one bus, two trailers, and one traffic cone in front of the ego car.",
+        "qtype": "perception",
+        "frame_token": "57b0a346e2c04bb7aeef2a66ab6831c6",
+        "pred": "In the image, there are several objects in front of the ego car:\n\n1. **Bicycle Lane Marking**: There is a white bicycle symbol on the road, indicating a designated bicycle lane.\n2. **Street Sign**: There is a street sign on the right side of the road, but the text on the",
+        "latency_s": 5.344045457999982,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "Is <c4,CAM_BACK_LEFT,1135.8,608.3> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "b96247bf95f3404c805bde586478e510",
+        "pred": "The image shows a road with a white arrow indicating a lane change. The arrow is pointing to the right, and there are orange traffic cones on the left side of the road. This suggests that there is a lane change ahead, and the vehicle in the image is likely changing lanes. There is no traffic sign visible in",
+        "latency_s": 5.386977794999893,
+        "n_in": 415,
+        "n_out": 64
+    },
+    {
+        "question": "Identify all the traffic elements in the front view, categorize them, determine their status, and predict the bounding box around each one. The output should be a list formatted as (c, s, x1, y1, x2, y2), where c represents the category, s denotes the status, and x1, y1, x2, y2 are the offsets of the top-left and bottom-right corners of the box relative to the center point.",
+        "answer": "There are three traffic elements in the front view. The information for these traffic elements is [(traffic light, red, 708.14, 374.73, 722.15, 410.48), (traffic light, red, 1246.65, 355.47, 1261.88, 398.95), (traffic light, unknown, 1229.75, 357.41, 1247.2, 400.33)].",
+        "qtype": "perception",
+        "frame_token": "b005b93130294a2ca679f3270f114c17",
+        "pred": "Here is the list of traffic elements identified in the front view of the image, categorized, and their status:\r\n\r\n1. Cars: (c, s, 150, 400, 200, 500)\r\n2. Trucks: (c, s, 200",
+        "latency_s": 5.502007565999975,
+        "n_in": 481,
+        "n_out": 64
+    },
+    {
+        "question": "What are objects to the front of the ego car?",
+        "answer": "There is one truck, many pedestrians, many cars, and one bicycle in front of the ego car.",
+        "qtype": "perception",
+        "frame_token": "31c0ee7ec6cd497d9fd22f04d12ebcb2",
+        "pred": "In the image, there are several objects in front of the ego car:\n\n1. **USPS (United States Postal Service) Delivery Van**: A white delivery van with the USPS logo on the side is parked on the left side of the road.\n2. **Pedestrian**: A person wearing a helmet is riding",
+        "latency_s": 5.456908471000133,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "Are there moving pedestrians to the back of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "010018b127ba496cafde85e457515b00",
+        "pred": "There are no pedestrians visible in the image.",
+        "latency_s": 2.3620644140000877,
+        "n_in": 397,
+        "n_out": 10
+    },
+    {
+        "question": "Is <c3,CAM_FRONT,480.0,550.0> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "c26c92cc645f424c90d6a2dad5f61b22",
+        "pred": "The image shows a traffic sign, specifically a traffic light, which is illuminated green. The sign is positioned on the left side of the road, and it is not a road barrier.",
+        "latency_s": 3.7507091009997566,
+        "n_in": 413,
+        "n_out": 38
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving fast.",
+        "qtype": "behavior",
+        "frame_token": "65c3b502c6f74bcf81f903f9fd830378",
+        "pred": "The ego vehicle is currently traveling on a multi-lane road with a construction zone on the right side. The construction zone appears to be a temporary barrier, possibly for roadwork or construction. The traffic appears to be moving smoothly, with no apparent congestion or delays.\n\nGiven the current traffic conditions, the ego vehicle should continue",
+        "latency_s": 5.362888808999742,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the truck that is to the front of the ego car?",
+        "answer": "The truck in front of the ego car is parked.",
+        "qtype": "perception",
+        "frame_token": "ab679f5fb0924fcb9b4049f7a3a27dfb",
+        "pred": "The truck in the image is stationary and not moving.",
+        "latency_s": 2.4206813630003126,
+        "n_in": 402,
+        "n_out": 12
+    },
+    {
+        "question": "What is the visual description of <c1,CAM_FRONT,711.7,521.7>?",
+        "answer": "Black SUV.",
+        "qtype": "perception",
+        "frame_token": "d831d1c65ce641b185b5ec6ae640e3af",
+        "pred": "The image shows a road intersection with a green traffic light. There are no visible pedestrians or vehicles in the image. The road appears to be a two-way street with a pedestrian crossing sign on the right side. The surroundings are green, with trees and a hedge.",
+        "latency_s": 4.68247105699993,
+        "n_in": 410,
+        "n_out": 54
+    },
+    {
+        "question": "Is <c2,CAM_BACK_RIGHT,871.7,371.9> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "8603972ba1fe4cb8b89d11d0ed05feb8",
+        "pred": "The image shows a street with a rain-soaked road and several vehicles. There are no traffic signs or road barriers visible in the image.",
+        "latency_s": 3.4143312719997994,
+        "n_in": 414,
+        "n_out": 29
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is not moving.",
+        "qtype": "behavior",
+        "frame_token": "d08050fc8623474cb4e66de7578e0cb0",
+        "pred": "The ego vehicle is currently stopped at a traffic light. The pedestrian on the right side of the image is approaching the intersection, and the pedestrian on the left side is already crossing the street. The pedestrian on the right side is closer to the intersection, so they may be in a better position to cross safely. The pedestrian",
+        "latency_s": 5.376670310999998,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "Will <c2,CAM_BACK,655.8,426.7> change its motion state based on <c1,CAM_FRONT_LEFT,935.0,536.7>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "a53ad70c4c254dcaaa74802ebf1a53d0",
+        "pred": "It is not possible to determine the motion state of the camera based on the given information. The image only shows the current state of the camera, and there is no information provided about the camera's motion.",
+        "latency_s": 4.161584432999916,
+        "n_in": 431,
+        "n_out": 42
+    },
+    {
+        "question": "What kind of traffic sign is <c5,CAM_FRONT,892.2,329.3>?",
+        "answer": "Traffic light.",
+        "qtype": "prediction",
+        "frame_token": "0e950d121d5a463ea0bbbc553e466d67",
+        "pred": "The traffic sign in the image is a \"One Way\" sign. It indicates that vehicles must travel in one direction only.",
+        "latency_s": 3.2486369670000386,
+        "n_in": 410,
+        "n_out": 26
+    },
+    {
+        "question": "What is the visual description of <c1,CAM_FRONT,759.2,560.8>?",
+        "answer": "White and green SUV.",
+        "qtype": "perception",
+        "frame_token": "f45b67707863435481d88c96ce5475d7",
+        "pred": "The image shows a street scene with several vehicles. A white bus is on the right side of the image, and a black car is on the left side. In the middle of the image, there is a white SUV with the word \"Sahara\" on the back. The background features tall buildings and a clear",
+        "latency_s": 5.329392861000088,
+        "n_in": 410,
+        "n_out": 64
+    },
+    {
+        "question": "Based on the observations of <c3,CAM_BACK_RIGHT,835.2,764.7>, what are possible actions to be taken by <c1,CAM_FRONT,1149.2,513.3>? What is the reason?",
+        "answer": "The action is to keep going at the same speed; the reason is that there is no safety issue.",
+        "qtype": "prediction",
+        "frame_token": "4156e2f593a94ee5866884d772f2db32",
+        "pred": "The actions that can be taken by <c1,CAM_FRONT,1149.2,513.3> are:\n\n1. <c1,CAM_FRONT,1149.2,513.3> can stop the motorcycle and look around the area.\n2. <",
+        "latency_s": 5.46668343500005,
+        "n_in": 443,
+        "n_out": 64
+    },
+    {
+        "question": "What object would consider <c2,CAM_BACK,1424.1,661.7> to be most relevant to its decision?",
+        "answer": "None.",
+        "qtype": "prediction",
+        "frame_token": "787ba35d2f0b4c1eaa0fa6f294a7b4e5",
+        "pred": "The object that would consider the coordinates <c2,CAM_BACK,1424.1,661.7> to be most relevant to its decision is the traffic light.",
+        "latency_s": 4.002326596999865,
+        "n_in": 417,
+        "n_out": 40
+    },
+    {
+        "question": "Are there motorcycles with riders to the front of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "48b954f6b559438d80a1413fda9c3e64",
+        "pred": "There is no motorcycle or rider visible in the image.",
+        "latency_s": 2.4708668090001993,
+        "n_in": 398,
+        "n_out": 12
+    },
+    {
+        "question": "Are there moving construction vehicles to the front left of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "59d6fc710e00457493e289313f64e1f7",
+        "pred": "There is no existence of any construction vehicles in the image.",
+        "latency_s": 2.3620516529999804,
+        "n_in": 399,
+        "n_out": 13
+    },
+    {
+        "question": "What are objects to the back of the ego car?",
+        "answer": "There are many pedestrians, two cars, one truck, and one bicycle behind the ego car.",
+        "qtype": "perception",
+        "frame_token": "748fadc13d0f443ca0f8c9c8d30ef1cc",
+        "pred": "In the image, there are several objects to the back of the ego car. These include:\n\n1. A white truck with a yellow and black sign on the side.\n2. A white car with a black roof.\n3. A white car with a black roof.\n4. A white car with a black roof.",
+        "latency_s": 5.3285150530000465,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "What is the observed status of object <c1,CAM_FRONT_RIGHT,940.8,489.2>?",
+        "answer": "Moving.",
+        "qtype": "perception",
+        "frame_token": "99bcb06196bb4974bd600b4fc553caad",
+        "pred": "The observed status of object <c1,CAM_FRONT_RIGHT,940.8,489.2> is a red car.",
+        "latency_s": 3.5698123940001096,
+        "n_in": 412,
+        "n_out": 31
+    },
+    {
+        "question": "Based on <c5,CAM_FRONT,851.7,292.0> in this scene, what is the most possible action of the ego vehicle?",
+        "answer": "Keep going at the same speed.",
+        "qtype": "planning",
+        "frame_token": "a773be8d16594aa28fd0717a8e21f42e",
+        "pred": "The most possible action of the ego vehicle in this scene is to continue straight ahead. The traffic light is green, and there are no visible obstacles or other vehicles in the immediate vicinity. The road appears clear, and the vehicle is moving forward.",
+        "latency_s": 4.615294018999975,
+        "n_in": 421,
+        "n_out": 50
+    },
+    {
+        "question": "Are <c3,CAM_FRONT,443.3,452.5> and <c2,CAM_FRONT,860.0,430.0> traffic signs?",
+        "answer": "Neither is a traffic sign.",
+        "qtype": "prediction",
+        "frame_token": "e500aa32d6a64690aad16622216a6bcd",
+        "pred": "The image shows a street scene with several vehicles and buildings. There are no traffic signs visible in the image.",
+        "latency_s": 3.1177753679999114,
+        "n_in": 428,
+        "n_out": 23
+    },
+    {
+        "question": "Are there bicycles without riders to the back left of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "a475df2663484288942be40c8b53a3c3",
+        "pred": "No, there are no bicycles without riders to the back left of the ego car. The image shows a single car parked on the left side of the road.",
+        "latency_s": 3.6675612340000043,
+        "n_in": 399,
+        "n_out": 33
+    },
+    {
+        "question": "What is the status of the trailers that are to the front left of the ego car?",
+        "answer": "Two trailers are parked.",
+        "qtype": "perception",
+        "frame_token": "f91352992b554cbb93f1551c4cb42d61",
+        "pred": "The status of the trailers that are to the front left of the ego car is not clear from the image. The image shows a rainy day with a dark sky and raindrops on the windshield, but it does not provide any specific information about the trailers.",
+        "latency_s": 4.774050424000052,
+        "n_in": 403,
+        "n_out": 52
+    },
+    {
+        "question": "What is the visual description of <c2,CAM_BACK_LEFT,805.0,512.5>?",
+        "answer": "Pedestrian.",
+        "qtype": "perception",
+        "frame_token": "6e06cb03afab4d1eb30b3e0d8eb4d19e",
+        "pred": "The image shows a rainy day with a cloudy sky. The scene includes a large truck with the word \"TRAVEL PARK\" on it, parked in a parking lot. There are also some construction barriers and a person working on the ground. The overall atmosphere is overcast and rainy.",
+        "latency_s": 5.24394865100021,
+        "n_in": 411,
+        "n_out": 59
+    },
+    {
+        "question": "Are there parked cars to the front left of the ego car?",
+        "answer": "Yes.",
+        "qtype": "perception",
+        "frame_token": "b4300050e763421486b64e78736aa814",
+        "pred": "Yes, there are parked cars to the front left of the ego car.",
+        "latency_s": 2.783384362999641,
+        "n_in": 398,
+        "n_out": 16
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is steering to the left. The ego vehicle is driving with normal speed.",
+        "qtype": "behavior",
+        "frame_token": "d016fad6b45d4112a910fe40e6c3a03d",
+        "pred": "The behavior of the ego vehicle in this scenario is to drive forward on the road. The road appears to be clear and there are no visible obstacles or traffic. The vehicle should continue to move forward at a safe speed, following any traffic rules and regulations.",
+        "latency_s": 4.82088313200029,
+        "n_in": 393,
+        "n_out": 52
+    },
+    {
+        "question": "Is there any traffic element in the front view?",
+        "answer": "Yes, there are some traffic elements in the front view.",
+        "qtype": "perception",
+        "frame_token": "2c68367cd38148e9bb43e2b094d30e77",
+        "pred": "In the front view, there is a traffic light located on the right side of the image.",
+        "latency_s": 3.0638143850001143,
+        "n_in": 395,
+        "n_out": 20
+    },
+    {
+        "question": "What object would consider <c3,CAM_FRONT,633.3,510.8> to be most relevant to its decision?",
+        "answer": "The ego vehicle.",
+        "qtype": "prediction",
+        "frame_token": "23fa9a7b75f0489aad02572dc7205b76",
+        "pred": "The object that would consider the camera at <c3,CAM_FRONT,633.3,510.8> to be most relevant is the building with the sign that reads \"450.\" This is because the sign is clearly visible and easily identifiable, making it the most relevant object in the",
+        "latency_s": 5.509778724000171,
+        "n_in": 416,
+        "n_out": 64
+    },
+    {
+        "question": "What is the moving status of object <c1,CAM_FRONT,694.2,445.8>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "cd02952686cf4e8d97a0a8be226f5726",
+        "pred": "The object in the image is a car. It is moving forward on the road.",
+        "latency_s": 3.011623440999756,
+        "n_in": 411,
+        "n_out": 18
+    },
+    {
+        "question": "Is <c2,CAM_BACK,879.2,439.2> an object that the ego vehicle should consider in the current scene?",
+        "answer": "No.",
+        "qtype": "planning",
+        "frame_token": "3bd38b7c268f40629b6d4aef1a6c7b8d",
+        "pred": "Yes, the object <c2,CAM_BACK,879.2,439.2> appears to be a tree located on the right side of the street. It is a small tree with a few branches, and it is situated on the sidewalk. The tree is likely to be a part of",
+        "latency_s": 5.565471648999846,
+        "n_in": 418,
+        "n_out": 64
+    },
+    {
+        "question": "Would <c2,CAM_BACK,1138.3,465.0> be in the moving direction of the ego vehicle?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "bb20ceb56cc5414dbfbea72c2ebd68a0",
+        "pred": "The car in the image is parked on the side of the road, not moving. Therefore, it is not in the moving direction of the ego vehicle.",
+        "latency_s": 3.8369018309999774,
+        "n_in": 416,
+        "n_out": 32
+    },
+    {
+        "question": "Are there moving construction vehicles to the back left of the ego car?",
+        "answer": "No.",
+        "qtype": "perception",
+        "frame_token": "80e84ccf181a428e939af2fbde7d4211",
+        "pred": "There is no existence of any construction vehicles in the image description.",
+        "latency_s": 2.8300261249996765,
+        "n_in": 399,
+        "n_out": 14
+    },
+    {
+        "question": "Are <c2,CAM_FRONT,865.8,498.3> and <c4,CAM_FRONT_LEFT,499.2,460.0> traffic signs?",
+        "answer": "Neither is a traffic sign.",
+        "qtype": "prediction",
+        "frame_token": "83ab7e07598d4a2a88f8acf5323c29a2",
+        "pred": "In the image, there are no traffic signs visible.",
+        "latency_s": 2.589015869999912,
+        "n_in": 429,
+        "n_out": 12
+    },
+    {
+        "question": "What is the moving status of object <c4,CAM_BACK,860.0,545.0>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "96e6a7bc70874a7baa373e058ab2a68f",
+        "pred": "The object <c4,CAM_BACK,860.0,545.0> is moving towards the camera.",
+        "latency_s": 3.5106262170002083,
+        "n_in": 411,
+        "n_out": 28
+    },
+    {
+        "question": "Is <c5,CAM_BACK,839.2,642.6> a traffic sign or a road barrier?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "cc4fe0cb5e094d798902dc19ea800510",
+        "pred": "The image shows a traffic sign, specifically a traffic light. The sign is mounted on a pole and is positioned above the road, indicating it is a traffic light.",
+        "latency_s": 3.860954039000262,
+        "n_in": 413,
+        "n_out": 34
+    },
+    {
+        "question": "What is the probability of colliding with <c1,CAM_BACK,1281.7,505.0> after the ego vehicle goes straight and keeps the same speed?",
+        "answer": "Low.",
+        "qtype": "planning",
+        "frame_token": "5486abfaea0f40d68576ad5c3fff76c1",
+        "pred": "The probability of colliding with the bus at the given coordinates is 0.",
+        "latency_s": 2.9935659299999315,
+        "n_in": 425,
+        "n_out": 17
+    },
+    {
+        "question": "What are objects to the front of the ego car?",
+        "answer": "There are three pedestrians, many cars, and many trucks in front of the ego car.",
+        "qtype": "perception",
+        "frame_token": "d843890e493748d2abcd8758de508761",
+        "pred": "The objects to the front of the ego car are:\n\n1. **Truck**: A large white truck with a refrigerated container on the back, driving on the road.\n2. **Semi-truck**: Another large truck, possibly a semi-truck, following the first truck.\n3. **Car**: A",
+        "latency_s": 5.518005006000294,
+        "n_in": 396,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the cars that are to the front right of the ego car?",
+        "answer": "Two cars are moving.",
+        "qtype": "perception",
+        "frame_token": "ba71abdfd5af46468a454858d7e5814e",
+        "pred": "The status of the cars to the front right of the ego car is unknown. The image only shows the front right of the ego car and the cars in the background.",
+        "latency_s": 3.87432438299993,
+        "n_in": 403,
+        "n_out": 35
+    },
+    {
+        "question": "What is the status of the pedestrians that are to the back of the ego car?",
+        "answer": "Three pedestrians are moving.",
+        "qtype": "perception",
+        "frame_token": "2795bb6b84d04123965b9511a0e74dad",
+        "pred": "The pedestrians in the background appear to be stationary and not moving.",
+        "latency_s": 2.7548990010000125,
+        "n_in": 402,
+        "n_out": 14
+    },
+    {
+        "question": "Based on the observations of <c2,CAM_FRONT_RIGHT,185.0,538.3>, what are possible actions to be taken by <c3,CAM_FRONT_RIGHT,349.2,565.0>? What is the reason?",
+        "answer": "The action is none, the reason is that there is no safety issue.",
+        "qtype": "prediction",
+        "frame_token": "601a0420347d4fdbaef00f623ce7a8b6",
+        "pred": "The actions that can be taken by <c3,CAM_FRONT_RIGHT,349.2,565.0> are:\n\n1. <c3,CAM_FRONT_RIGHT,349.2,565.0> is likely to be a pedestrian or a cyclist.\n2. The",
+        "latency_s": 5.460962343000119,
+        "n_in": 443,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving with normal speed.",
+        "qtype": "behavior",
+        "frame_token": "4e6ff45432d640aca358b9f710045288",
+        "pred": "The ego vehicle is a silver car that is currently in motion and is traveling down the road. It appears to be following the cyclist and is not in immediate danger of colliding with them. The cyclist is riding their bicycle on the right side of the road, and the car is following behind them. The road appears to",
+        "latency_s": 5.52143334900029,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "Will <c1,CAM_BACK,788.3,672.5> be in the moving direction of <c4,CAM_FRONT,362.5,574.2>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "38e62c1800df44c78fda59afe56cfd2d",
+        "pred": "The person in the image is walking across the street, not moving in the direction of the camera.",
+        "latency_s": 3.037630820999766,
+        "n_in": 430,
+        "n_out": 21
+    },
+    {
+        "question": "Will <c1,CAM_FRONT,296.7,495.8> be in the moving direction of <c3,CAM_FRONT_RIGHT,377.5,626.7>?",
+        "answer": "No.",
+        "qtype": "prediction",
+        "frame_token": "6a52d8fb7e7d426bb701a454bd3a02ed",
+        "pred": "The truck in the image is moving towards the right side of the frame.",
+        "latency_s": 2.688077579000037,
+        "n_in": 431,
+        "n_out": 16
+    },
+    {
+        "question": "What object should the ego vehicle notice first when the ego vehicle is getting to the next possible location? What is the state of the object that is first noticed by the ego vehicle and what action should the ego vehicle take? What object should the ego vehicle notice second when the ego vehicle is getting to the next possible location? What is the state of the object perceived by the ego vehicle as second and what action should the ego vehicle take? What object should the ego vehicle notice third? What is the state of the object perceived by the ego vehicle as third and what action should the ego vehicle take?",
+        "answer": "Firstly, notice that <c2,CAM_FRONT_LEFT,375.8,663.8>. The object is turning left, so the ego vehicle should continue ahead at the same speed. Secondly, notice that <c4,CAM_FRONT,919.2,495.8>. The object is going ahead, so the ego vehicle should continue ahead at the same speed. Thirdly, notice that <c3,CAM_BACK,823.3,531.7>. The object is going ahead, so the ego vehicle should continue ahead at the same speed.",
+        "qtype": "prediction",
+        "frame_token": "d756bfa214334632aa9835d22a76f620",
+        "pred": "When the ego vehicle is getting to the next possible location, the first object the ego vehicle should notice is the traffic light. The traffic light is currently green, indicating that it is safe to proceed. The ego vehicle should proceed with caution and follow the traffic rules, as the traffic light is the first object to be noticed",
+        "latency_s": 5.580261448999863,
+        "n_in": 504,
+        "n_out": 64
+    },
+    {
+        "question": "What actions could the ego vehicle take based on <c5,CAM_FRONT,726.7,498.3>? Why take this action and what's the probability?",
+        "answer": "The action is to keep going at the same speed. The reason is to maintain a safe distance, which is high.",
+        "qtype": "planning",
+        "frame_token": "501c07653ee144fe864f8c572e1605d9",
+        "pred": "The ego vehicle is currently facing a traffic light that is showing a yellow light. Based on the traffic light, the ego vehicle should proceed with caution and prepare to stop if necessary. The probability of the ego vehicle stopping at this intersection is high, as the traffic light is showing a yellow light, which typically indicates that the",
+        "latency_s": 5.5128251839996665,
+        "n_in": 423,
+        "n_out": 64
+    },
+    {
+        "question": "What is the visual description of <c3,CAM_FRONT_RIGHT,316.6,485.0>?",
+        "answer": "Blue truck.",
+        "qtype": "perception",
+        "frame_token": "9ca3ae3c6a8b4776b8543bb94f76ce5f",
+        "pred": "The image shows a road with a green grassy area on the left side and a fence on the right side. There are trees and a sign with the word \"Mediacorp\" on it. The road appears to be empty and there are no visible vehicles or people. The sky is overcast, and the overall",
+        "latency_s": 5.619679799000096,
+        "n_in": 411,
+        "n_out": 64
+    },
+    {
+        "question": "Predict the behavior of the ego vehicle.",
+        "answer": "The ego vehicle is going straight. The ego vehicle is driving very fast.",
+        "qtype": "behavior",
+        "frame_token": "a04306e835d94d0eb2753d7bade77b75",
+        "pred": "The image shows a road with a \"Caution\" sign, indicating that there might be construction or roadwork ahead. The road appears to be empty, suggesting that the ego vehicle should proceed with caution and be prepared to stop if necessary. The road is well-maintained, and there are no visible obstacles or hazards",
+        "latency_s": 5.528994025999964,
+        "n_in": 393,
+        "n_out": 64
+    },
+    {
+        "question": "What is the priority of the objects that the ego vehicle should consider?(in descending order)",
+        "answer": "<c3,CAM_FRONT,827.4,717.5>, <c2,CAM_FRONT,1020.0,476.7>, <c1,CAM_BACK,1330.8,490.8>.",
+        "qtype": "planning",
+        "frame_token": "1e826ac20baa41bbbe2046b14897e618",
+        "pred": "1. Vehicles on the right side of the road\n2. Vehicles on the left side of the road\n3. Vehicles in the middle of the road",
+        "latency_s": 3.7738978570000654,
+        "n_in": 403,
+        "n_out": 32
+    },
+    {
+        "question": "What is the relative positioning of the important objects in the current scene?",
+        "answer": "<c3,CAM_FRONT,1143.3,485.0> is in front of <c1,CAM_FRONT,526.7,539.2>, <c4,CAM_FRONT,865.0,476.7> is in front of <c1,CAM_FRONT,526.7,539.2>, <c5,CAM_FRONT,812.8,484.8> is in front of <c1,CAM_FRONT,526.7,539.2>, <c2,CAM_BACK,947.5,512.5> is in the back of <c1,CAM_FRONT,526.7,539.2>, <c3,CAM_FRONT,1143.3,485.0> is in front of <c2,CAM_BACK,947.5,512.5>, <c4,CAM_FRONT,865.0,476.7> is in front of <c2,CAM_BACK,947.5,512.5>, <c5,CAM_FRONT,812.8,484.8> is in front of <c2,CAM_BACK,947.5,512.5>, <c4,CAM_FRONT,865.0,476.7> is in front of <c3,CAM_FRONT,1143.3,485.0>, <c5,CAM_FRONT,812.8,484.8> is in front of <c3,CAM_FRONT,1143.3,485.0> and <c5,CAM_FRONT,812.8,484.8> is on the back left of <c4,CAM_FRONT,865.0,476.7>.",
+        "qtype": "perception",
+        "frame_token": "9fe998b6018f472d9af54dab47e80f34",
+        "pred": "The important objects in the current scene are:\n\n1. A person walking on the sidewalk.\n2. A blue bus on the road.\n3. A blue truck on the road.\n4. A blue bus on the road.\n5. A blue bus on the road.\n6. A blue bus on the road.\n7",
+        "latency_s": 5.566768303000117,
+        "n_in": 399,
+        "n_out": 64
+    },
+    {
+        "question": "What is the status of the car that is to the back right of the ego car?",
+        "answer": "One car is parked.",
+        "qtype": "perception",
+        "frame_token": "8f800722c7364cf9880cacf850b8550b",
+        "pred": "The car that is to the back right of the ego car is a black Toyota.",
+        "latency_s": 3.040476710999883,
+        "n_in": 403,
+        "n_out": 18
+    },
+    {
+        "question": "Based on the observations of <c3,CAM_FRONT,756.7,540.0>, what are possible actions to be taken by <c2,CAM_FRONT,648.3,493.3>? What is the reason?",
+        "answer": "The action is to decelerate and go ahead; the reason is to follow the traffic rules.",
+        "qtype": "prediction",
+        "frame_token": "303b6a3fdf8b4d9384c2668c07c604c7",
+        "pred": "The image shows a dark street with streetlights and a car in the distance. Based on the observations, the possible actions for <c2,CAM_FRONT,648.3,493.3> are to slow down and prepare to stop. The reason is that the car in the distance is approaching",
+        "latency_s": 5.585193481999795,
+        "n_in": 441,
+        "n_out": 64
+    },
+    {
+        "question": "What is the moving status of object <c2,CAM_FRONT,1003.3,501.7>?",
+        "answer": "Going ahead.",
+        "qtype": "perception",
+        "frame_token": "0a571660608e4cd6a30d34b598b35424",
+        "pred": "The object <c2,CAM_FRONT,1003.3,501.7> is a motorcycle moving towards the right side of the road.",
+        "latency_s": 3.9737305660000857,
+        "n_in": 412,
+        "n_out": 35
+    }
+]

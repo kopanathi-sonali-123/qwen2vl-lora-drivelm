@@ -1,0 +1,33 @@
+# Repo metadata
+.git/
+.github/
+.gitignore
+.dockerignore
+*.md
+docs/
+
+# Notebooks + intermediate data
+notebooks/
+data/
+checkpoints/
+*.zip
+*.tar
+*.tgz
+*.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
